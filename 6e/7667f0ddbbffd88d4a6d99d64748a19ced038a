@@ -1,0 +1,1463 @@
+.trae/skills/element-plus-helper/references/en-US/component/affix.md
+  s_4711f22539a1a2::t_ad23e2f3ce56be 1-71
+.trae/skills/element-plus-helper/references/en-US/component/alert.md
+  s_4711f22539a1a2::t_670f7091a8bd59 1-105
+.trae/skills/element-plus-helper/references/en-US/component/anchor.md
+  s_4711f22539a1a2::t_d488d77c8e59b6 1-122
+.trae/skills/element-plus-helper/references/en-US/component/autocomplete.md
+  s_4711f22539a1a2::t_6160b6cd02cb76 1-131
+.trae/skills/element-plus-helper/references/en-US/component/avatar.md
+  s_4711f22539a1a2::t_68a6326d7c643e 1-102
+.trae/skills/element-plus-helper/references/en-US/component/backtop.md
+  s_4711f22539a1a2::t_cf259c4ba38f3d 1-51
+.trae/skills/element-plus-helper/references/en-US/component/badge.md
+  s_4711f22539a1a2::t_17ba28c357412e 1-80
+.trae/skills/element-plus-helper/references/en-US/component/border.md
+  s_4711f22539a1a2::t_289ac2e5271a74 1-38
+.trae/skills/element-plus-helper/references/en-US/component/breadcrumb.md
+  s_4711f22539a1a2::t_9ed0fe6b2ed5b5 1-54
+.trae/skills/element-plus-helper/references/en-US/component/button.md
+  s_4711f22539a1a2::t_a9ac1859cb7259 1-198
+.trae/skills/element-plus-helper/references/en-US/component/calendar.md
+  s_4711f22539a1a2::t_cb9921f053c2f8 1-93
+.trae/skills/element-plus-helper/references/en-US/component/card.md
+  s_4711f22539a1a2::t_f93d1841940330 1-70
+.trae/skills/element-plus-helper/references/en-US/component/carousel.md
+  s_4711f22539a1a2::t_f54183cb010f40 1-132
+.trae/skills/element-plus-helper/references/en-US/component/cascader.md
+  s_4711f22539a1a2::t_93b196d516bf2c 1-454
+.trae/skills/element-plus-helper/references/en-US/component/checkbox.md
+  s_4711f22539a1a2::t_a51fdc1329c936 1-201
+.trae/skills/element-plus-helper/references/en-US/component/collapse.md
+  s_4711f22539a1a2::t_ceeb588f118957 1-129
+.trae/skills/element-plus-helper/references/en-US/component/color-picker-panel.md
+  s_4711f22539a1a2::t_63c4b5de110718 1-82
+.trae/skills/element-plus-helper/references/en-US/component/color-picker.md
+  s_4711f22539a1a2::t_6a02ef78447bcc 1-86
+.trae/skills/element-plus-helper/references/en-US/component/color.md
+  s_4711f22539a1a2::t_ed0628ddf9077b 1-81
+.trae/skills/element-plus-helper/references/en-US/component/config-provider.md
+  s_4711f22539a1a2::t_872968dd80b3d3 1-177
+.trae/skills/element-plus-helper/references/en-US/component/container.md
+  s_4711f22539a1a2::t_2c76ba0fc74e3f 1-144
+.trae/skills/element-plus-helper/references/en-US/component/date-picker-panel.md
+  s_4711f22539a1a2::t_cb70dbe420c55f 1-99
+.trae/skills/element-plus-helper/references/en-US/component/date-picker.md
+  s_4711f22539a1a2::t_66835e28022c77 1-280
+.trae/skills/element-plus-helper/references/en-US/component/datetime-picker.md
+  s_4711f22539a1a2::t_c223216e502660 1-188
+.trae/skills/element-plus-helper/references/en-US/component/descriptions.md
+  s_4711f22539a1a2::t_551b9951e6f12a 1-94
+.trae/skills/element-plus-helper/references/en-US/component/dialog.md
+  s_4711f22539a1a2::t_26eabb5f20fb65 1-254
+.trae/skills/element-plus-helper/references/en-US/component/divider.md
+  s_4711f22539a1a2::t_9b1f4b87c66bf2 1-62
+.trae/skills/element-plus-helper/references/en-US/component/drawer.md
+  s_4711f22539a1a2::t_f716cb0e672fc8 1-171
+.trae/skills/element-plus-helper/references/en-US/component/dropdown.md
+  s_4711f22539a1a2::t_5de556373fa812 1-177
+.trae/skills/element-plus-helper/references/en-US/component/empty.md
+  s_4711f22539a1a2::t_1f2901ca0bdc6d 1-85
+.trae/skills/element-plus-helper/references/en-US/component/form.md
+  s_4711f22539a1a2::t_08045241cb133e 1-305
+.trae/skills/element-plus-helper/references/en-US/component/icon.md
+  s_4711f22539a1a2::t_160b32a4a24a20 1-235
+.trae/skills/element-plus-helper/references/en-US/component/image.md
+  s_4711f22539a1a2::t_eee41f091b36a9 1-190
+.trae/skills/element-plus-helper/references/en-US/component/infinite-scroll.md
+  s_4711f22539a1a2::t_7271b9282034c1 1-42
+.trae/skills/element-plus-helper/references/en-US/component/input-number.md
+  s_4711f22539a1a2::t_7070cab2f14eb6 1-169
+.trae/skills/element-plus-helper/references/en-US/component/input-otp.md
+  s_4711f22539a1a2::t_e8d0313f0218ae 1-130
+.trae/skills/element-plus-helper/references/en-US/component/input-tag.md
+  s_4711f22539a1a2::t_e7e820f0795d88 1-189
+.trae/skills/element-plus-helper/references/en-US/component/input.md
+  s_4711f22539a1a2::t_d1e1d360837e57 1-232
+.trae/skills/element-plus-helper/references/en-US/component/layout.md
+  s_4711f22539a1a2::t_d00ad77642bc3c 1-148
+.trae/skills/element-plus-helper/references/en-US/component/link.md
+  s_4711f22539a1a2::t_8e77ef23354d55 1-119
+.trae/skills/element-plus-helper/references/en-US/component/loading.md
+  s_4711f22539a1a2::t_b305be3fce5f2e 1-132
+.trae/skills/element-plus-helper/references/en-US/component/mention.md
+  s_4711f22539a1a2::t_74805779e66ecc 1-166
+.trae/skills/element-plus-helper/references/en-US/component/menu.md
+  s_4711f22539a1a2::t_dffd46bbbd7d72 1-229
+.trae/skills/element-plus-helper/references/en-US/component/message-box.md
+  s_4711f22539a1a2::t_dc31bcc120b709 1-214
+.trae/skills/element-plus-helper/references/en-US/component/message.md
+  s_4711f22539a1a2::t_4c70bf1814f973 1-146
+.trae/skills/element-plus-helper/references/en-US/component/notification.md
+  s_4711f22539a1a2::t_27818fb8f8cc42 1-166
+.trae/skills/element-plus-helper/references/en-US/component/overview.md
+  s_4711f22539a1a2::t_49b4e69cca4a11 1-10
+.trae/skills/element-plus-helper/references/en-US/component/page-header.md
+  s_4711f22539a1a2::t_0656b2e710ee57 1-126
+.trae/skills/element-plus-helper/references/en-US/component/pagination.md
+  s_4711f22539a1a2::t_05b48b24f5fc67 1-123
+.trae/skills/element-plus-helper/references/en-US/component/popconfirm.md
+  s_4711f22539a1a2::t_e5539a62c6c8c6 1-90
+.trae/skills/element-plus-helper/references/en-US/component/popover.md
+  s_4711f22539a1a2::t_4827c204b2beb0 1-129
+.trae/skills/element-plus-helper/references/en-US/component/progress.md
+  s_4711f22539a1a2::t_0b0a44b05ec35a 1-105
+.trae/skills/element-plus-helper/references/en-US/component/radio.md
+  s_4711f22539a1a2::t_9ee868ea2ce1af 1-163
+.trae/skills/element-plus-helper/references/en-US/component/rate.md
+  s_4711f22539a1a2::t_d74795e7137043 1-126
+.trae/skills/element-plus-helper/references/en-US/component/result.md
+  s_4711f22539a1a2::t_2028ff30f2a964 1-43
+.trae/skills/element-plus-helper/references/en-US/component/scrollbar.md
+  s_4711f22539a1a2::t_3be89e67e5febd 1-96
+.trae/skills/element-plus-helper/references/en-US/component/segmented.md
+  s_4711f22539a1a2::t_ef5fcb5daba3e4 1-127
+.trae/skills/element-plus-helper/references/en-US/component/select-v2.md
+  s_4711f22539a1a2::t_97a892ac7eb1a5 1-373
+.trae/skills/element-plus-helper/references/en-US/component/select.md
+  s_4711f22539a1a2::t_0c8f6ede605658 1-373
+.trae/skills/element-plus-helper/references/en-US/component/skeleton.md
+  s_4711f22539a1a2::t_1a2f806dd5b5c1 1-147
+.trae/skills/element-plus-helper/references/en-US/component/slider.md
+  s_4711f22539a1a2::t_ef14a9be576f14 1-141
+.trae/skills/element-plus-helper/references/en-US/component/space.md
+  s_4711f22539a1a2::t_269da4d30cd785 1-143
+.trae/skills/element-plus-helper/references/en-US/component/splitter.md
+  s_4711f22539a1a2::t_847a1cc3f41625 1-118
+.trae/skills/element-plus-helper/references/en-US/component/statistic.md
+  s_4711f22539a1a2::t_57880662be3f4d 1-100
+.trae/skills/element-plus-helper/references/en-US/component/steps.md
+  s_4711f22539a1a2::t_4a7860d58a4941 1-123
+.trae/skills/element-plus-helper/references/en-US/component/switch.md
+  s_4711f22539a1a2::t_d9a84b1cdebbed 1-148
+.trae/skills/element-plus-helper/references/en-US/component/table-v2.md
+  s_4711f22539a1a2::t_1f2d0c3c0717d6 1-589
+.trae/skills/element-plus-helper/references/en-US/component/table.md
+  s_4711f22539a1a2::t_907747b2b75304 1-542
+.trae/skills/element-plus-helper/references/en-US/component/tabs.md
+  s_4711f22539a1a2::t_14e09292614cfc 1-181
+.trae/skills/element-plus-helper/references/en-US/component/tag.md
+  s_4711f22539a1a2::t_6ff3c7ad1dd7be 1-124
+.trae/skills/element-plus-helper/references/en-US/component/text.md
+  s_4711f22539a1a2::t_06196ca1e750ee 1-66
+.trae/skills/element-plus-helper/references/en-US/component/time-picker.md
+  s_4711f22539a1a2::t_384d5fceafaaa9 1-121
+.trae/skills/element-plus-helper/references/en-US/component/time-select.md
+  s_4711f22539a1a2::t_03ff56770c5e30 1-92
+.trae/skills/element-plus-helper/references/en-US/component/timeline.md
+  s_4711f22539a1a2::t_d841bfcf48ef82 1-112
+.trae/skills/element-plus-helper/references/en-US/component/tooltip.md
+  s_4711f22539a1a2::t_058e4ac1767e34 1-233
+.trae/skills/element-plus-helper/references/en-US/component/tour.md
+  s_4711f22539a1a2::t_71e9cc320b0c50 1-142
+.trae/skills/element-plus-helper/references/en-US/component/transfer.md
+  s_4711f22539a1a2::t_785767df80b71c 1-154
+.trae/skills/element-plus-helper/references/en-US/component/tree-select.md
+  s_4711f22539a1a2::t_a6a4874fe52272 1-184
+.trae/skills/element-plus-helper/references/en-US/component/tree-v2.md
+  s_4711f22539a1a2::t_c3c3754b6803d9 1-201
+.trae/skills/element-plus-helper/references/en-US/component/tree.md
+  s_4711f22539a1a2::t_7730fcdf1627d0 1-272
+.trae/skills/element-plus-helper/references/en-US/component/typography.md
+  s_4711f22539a1a2::t_bc585730594a87 1-40
+.trae/skills/element-plus-helper/references/en-US/component/upload.md
+  s_4711f22539a1a2::t_cb3777d3832356 1-206
+.trae/skills/element-plus-helper/references/en-US/component/watermark.md
+  s_4711f22539a1a2::t_43e62e08847b32 1-83
+.trae/skills/element-plus-helper/references/en-US/guide/changelog.md
+  s_4711f22539a1a2::t_b8c8e105f3720e 1-20
+.trae/skills/element-plus-helper/references/en-US/guide/commit-examples.md
+  s_4711f22539a1a2::t_39460a93673477 1-90
+.trae/skills/element-plus-helper/references/en-US/guide/custom-defaults.md
+  s_4711f22539a1a2::t_aee79177fb5c16 1-55
+.trae/skills/element-plus-helper/references/en-US/guide/dark-mode.md
+  s_4711f22539a1a2::t_f34c3c62ddb175 1-80
+.trae/skills/element-plus-helper/references/en-US/guide/design.md
+  s_4711f22539a1a2::t_2d1c22eed9ec62 1-42
+.trae/skills/element-plus-helper/references/en-US/guide/dev-faq.md
+  s_4711f22539a1a2::t_b6862485a5c034 1-41
+.trae/skills/element-plus-helper/references/en-US/guide/dev-guide.md
+  s_4711f22539a1a2::t_bd583ea9a4087b 1-77
+.trae/skills/element-plus-helper/references/en-US/guide/i18n.md
+  s_4711f22539a1a2::t_7064408f7eb4ac 1-145
+.trae/skills/element-plus-helper/references/en-US/guide/installation.md
+  s_4711f22539a1a2::t_1a948366aa8bdf 1-149
+.trae/skills/element-plus-helper/references/en-US/guide/migration.md
+  s_4711f22539a1a2::t_3945b3e99c938a 1-25
+.trae/skills/element-plus-helper/references/en-US/guide/namespace.md
+  s_4711f22539a1a2::t_c693e5db9370db 1-67
+.trae/skills/element-plus-helper/references/en-US/guide/nav.md
+  s_4711f22539a1a2::t_6a6bce8ef320cb 1-73
+.trae/skills/element-plus-helper/references/en-US/guide/quickstart.md
+  s_4711f22539a1a2::t_6d9ff3ffe1b3a1 1-245
+.trae/skills/element-plus-helper/references/en-US/guide/ssr.md
+  s_4711f22539a1a2::t_531a4b0ec17375 1-147
+.trae/skills/element-plus-helper/references/en-US/guide/theming.md
+  s_4711f22539a1a2::t_9bf9ffc7b05918 1-250
+.trae/skills/element-plus-helper/references/en-US/guide/transitions.md
+  s_4711f22539a1a2::t_720b94d34b7a13 1-48
+.trae/skills/element-plus-helper/references/en-US/guide/translation.md
+  s_4711f22539a1a2::t_99c5a7f9491043 1-39
+.trae/skills/element-plus-helper/references/examples/examples/.eslintrc.json
+  s_4711f22539a1a2::t_9786aeeca4a4ca 1-7
+.trae/skills/element-plus-helper/references/examples/examples/affix/basic.vue
+  s_4711f22539a1a2::t_3e186d11c999d3 1-5
+.trae/skills/element-plus-helper/references/examples/examples/affix/fixed.vue
+  s_4711f22539a1a2::t_67b2ae5d3fd9f3 1-5
+.trae/skills/element-plus-helper/references/examples/examples/affix/target.vue
+  s_4711f22539a1a2::t_503849ca34c1ea 1-16
+.trae/skills/element-plus-helper/references/examples/examples/alert/basic.vue
+  s_4711f22539a1a2::t_afebfbae793eae 1-18
+.trae/skills/element-plus-helper/references/examples/examples/alert/center.vue
+  s_4711f22539a1a2::t_58328c34ca2a21 1-18
+.trae/skills/element-plus-helper/references/examples/examples/alert/close-button.vue
+  s_4711f22539a1a2::t_e739bab78841c5 1-23
+.trae/skills/element-plus-helper/references/examples/examples/alert/description.vue
+  s_4711f22539a1a2::t_260bc5b398ca4a 1-9
+.trae/skills/element-plus-helper/references/examples/examples/alert/icon-description.vue
+  s_4711f22539a1a2::t_5b9af7f26552e0 1-45
+.trae/skills/element-plus-helper/references/examples/examples/alert/icon.vue
+  s_4711f22539a1a2::t_094b674e438534 1-27
+.trae/skills/element-plus-helper/references/examples/examples/alert/theme.vue
+  s_4711f22539a1a2::t_64e8800a163619 1-18
+.trae/skills/element-plus-helper/references/examples/examples/anchor/affix.vue
+  s_4711f22539a1a2::t_f87b8940ca7ea3 1-35
+.trae/skills/element-plus-helper/references/examples/examples/anchor/basic.vue
+  s_4711f22539a1a2::t_ca0b68495c4914 1-33
+.trae/skills/element-plus-helper/references/examples/examples/anchor/change.vue
+  s_4711f22539a1a2::t_44321d33929947 1-37
+.trae/skills/element-plus-helper/references/examples/examples/anchor/horizontal.vue
+  s_4711f22539a1a2::t_d0df77e1be84ac 1-22
+.trae/skills/element-plus-helper/references/examples/examples/anchor/scroll.vue
+  s_4711f22539a1a2::t_079770a1fc6d83 1-78
+.trae/skills/element-plus-helper/references/examples/examples/anchor/underline.vue
+  s_4711f22539a1a2::t_cccbffdef9b306 1-33
+.trae/skills/element-plus-helper/references/examples/examples/autocomplete/autocomplete-template.vue
+  s_4711f22539a1a2::t_1a2647f81f6d08 1-87
+.trae/skills/element-plus-helper/references/examples/examples/autocomplete/autocomplete.vue
+  s_4711f22539a1a2::t_3f20d28ca97aa2 1-106
+.trae/skills/element-plus-helper/references/examples/examples/autocomplete/custom-header-footer.vue
+  s_4711f22539a1a2::t_cad493577596bd 1-106
+.trae/skills/element-plus-helper/references/examples/examples/autocomplete/custom-loading.vue
+  s_4711f22539a1a2::t_56d288d78ddd0f 1-198
+.trae/skills/element-plus-helper/references/examples/examples/autocomplete/remote-search.vue
+  s_4711f22539a1a2::t_31e80ecf49d52a 1-60
+.trae/skills/element-plus-helper/references/examples/examples/avatar/basic.vue
+  s_4711f22539a1a2::t_908c3718a03956 1-71
+.trae/skills/element-plus-helper/references/examples/examples/avatar/fallback.vue
+  s_4711f22539a1a2::t_2626221283d5fb 1-13
+.trae/skills/element-plus-helper/references/examples/examples/avatar/fit.vue
+  s_4711f22539a1a2::t_cf089e738107e3 1-47
+.trae/skills/element-plus-helper/references/examples/examples/avatar/group.vue
+  s_4711f22539a1a2::t_6938a33fc09403 1-51
+.trae/skills/element-plus-helper/references/examples/examples/avatar/types.vue
+  s_4711f22539a1a2::t_aa3508acfdb73c 1-33
+.trae/skills/element-plus-helper/references/examples/examples/backtop/basic.vue
+  s_4711f22539a1a2::t_29ba6713489177 1-4
+.trae/skills/element-plus-helper/references/examples/examples/backtop/custom.vue
+  s_4711f22539a1a2::t_6967ab31b1f068 1-18
+.trae/skills/element-plus-helper/references/examples/examples/badge/basic.vue
+  s_4711f22539a1a2::t_71f6fe6d4a650a 1-50
+.trae/skills/element-plus-helper/references/examples/examples/badge/customize.vue
+  s_4711f22539a1a2::t_d75f30d1876aaa 1-37
+.trae/skills/element-plus-helper/references/examples/examples/badge/dot.vue
+  s_4711f22539a1a2::t_6c01477abf47e4 1-17
+.trae/skills/element-plus-helper/references/examples/examples/badge/max.vue
+  s_4711f22539a1a2::t_134e3f0749532a 1-15
+.trae/skills/element-plus-helper/references/examples/examples/badge/offset.vue
+  s_4711f22539a1a2::t_c6f3249167ccca 1-12
+.trae/skills/element-plus-helper/references/examples/examples/border/border.vue
+  s_4711f22539a1a2::t_98e78b9bc81e7a 1-42
+.trae/skills/element-plus-helper/references/examples/examples/border/radius.vue
+  s_4711f22539a1a2::t_d8f84138da8b16 1-74
+.trae/skills/element-plus-helper/references/examples/examples/border/shadow.vue
+  s_4711f22539a1a2::t_3cb4b70fbc160a 1-54
+.trae/skills/element-plus-helper/references/examples/examples/breadcrumb/basic.vue
+  s_4711f22539a1a2::t_faafabc26e5dfb 1-10
+.trae/skills/element-plus-helper/references/examples/examples/breadcrumb/icon.vue
+  s_4711f22539a1a2::t_c68bc7a0c7bf04 1-12
+.trae/skills/element-plus-helper/references/examples/examples/button/basic.vue
+  s_4711f22539a1a2::t_572d862d232183 1-78
+.trae/skills/element-plus-helper/references/examples/examples/button/custom.vue
+  s_4711f22539a1a2::t_b377c616f00f53 1-27
+.trae/skills/element-plus-helper/references/examples/examples/button/disabled.vue
+  s_4711f22539a1a2::t_e490e742e2472d 1-40
+.trae/skills/element-plus-helper/references/examples/examples/button/group.vue
+  s_4711f22539a1a2::t_822d53c8234c3c 1-33
+.trae/skills/element-plus-helper/references/examples/examples/button/icon.vue
+  s_4711f22539a1a2::t_fbe891e334a305 1-15
+.trae/skills/element-plus-helper/references/examples/examples/button/link.vue
+  s_4711f22539a1a2::t_01df43ba1b0ec1 1-37
+.trae/skills/element-plus-helper/references/examples/examples/button/loading.vue
+  s_4711f22539a1a2::t_694f70c9768241 1-46
+.trae/skills/element-plus-helper/references/examples/examples/button/size.vue
+  s_4711f22539a1a2::t_28f6558d4b6cbe 1-27
+.trae/skills/element-plus-helper/references/examples/examples/button/tag.vue
+  s_4711f22539a1a2::t_5a58f98e1fbfa5 1-13
+.trae/skills/element-plus-helper/references/examples/examples/button/text.vue
+  s_4711f22539a1a2::t_0d0d5b1cb27394 1-50
+.trae/skills/element-plus-helper/references/examples/examples/calendar/basic.vue
+  s_4711f22539a1a2::t_2da718eff877f9 1-9
+.trae/skills/element-plus-helper/references/examples/examples/calendar/controller-type.vue
+  s_4711f22539a1a2::t_1dcf74c1cbadf9 1-15
+.trae/skills/element-plus-helper/references/examples/examples/calendar/customize.vue
+  s_4711f22539a1a2::t_a6577d15688656 1-16
+.trae/skills/element-plus-helper/references/examples/examples/calendar/header.vue
+  s_4711f22539a1a2::t_9c91a75eade100 1-35
+.trae/skills/element-plus-helper/references/examples/examples/calendar/range.vue
+  s_4711f22539a1a2::t_43849dada737eb 1-3
+.trae/skills/element-plus-helper/references/examples/examples/card/basic.vue
+  s_4711f22539a1a2::t_85abb17bbfdd94 1-11
+.trae/skills/element-plus-helper/references/examples/examples/card/shadow.vue
+  s_4711f22539a1a2::t_d9e377fdf6a90b 1-7
+.trae/skills/element-plus-helper/references/examples/examples/card/simple.vue
+  s_4711f22539a1a2::t_fc05bb42be3ff4 1-5
+.trae/skills/element-plus-helper/references/examples/examples/card/with-images.vue
+  s_4711f22539a1a2::t_474ae07c4a8b7b 1-9
+.trae/skills/element-plus-helper/references/examples/examples/carousel/arrows.vue
+  s_4711f22539a1a2::t_52807644386601 1-25
+.trae/skills/element-plus-helper/references/examples/examples/carousel/auto-height.vue
+  s_4711f22539a1a2::t_359e0675e7a1fd 1-43
+.trae/skills/element-plus-helper/references/examples/examples/carousel/basic.vue
+  s_4711f22539a1a2::t_4f7f58b3766866 1-42
+.trae/skills/element-plus-helper/references/examples/examples/carousel/card.vue
+  s_4711f22539a1a2::t_b61b918a8c8b49 1-25
+.trae/skills/element-plus-helper/references/examples/examples/carousel/indicator.vue
+  s_4711f22539a1a2::t_bae7d598eea0b7 1-25
+.trae/skills/element-plus-helper/references/examples/examples/carousel/motion-blur.vue
+  s_4711f22539a1a2::t_9dbb187f2cef76 1-43
+.trae/skills/element-plus-helper/references/examples/examples/carousel/vertical.vue
+  s_4711f22539a1a2::t_c0ce425261c6a1 1-37
+.trae/skills/element-plus-helper/references/examples/examples/cascader/any-level.vue
+  s_4711f22539a1a2::t_596d8d8982fa34 1-290
+.trae/skills/element-plus-helper/references/examples/examples/cascader/basic.vue
+  s_4711f22539a1a2::t_5fe934d9fce0d3 1-298
+.trae/skills/element-plus-helper/references/examples/examples/cascader/check-on-click-node.vue
+  s_4711f22539a1a2::t_ff8074a340d566 1-114
+.trae/skills/element-plus-helper/references/examples/examples/cascader/clear-icon.vue
+  s_4711f22539a1a2::t_47717977205d6d 1-25
+.trae/skills/element-plus-helper/references/examples/examples/cascader/clearable.vue
+  s_4711f22539a1a2::t_1e3aedf5f4cfc2 1-274
+.trae/skills/element-plus-helper/references/examples/examples/cascader/custom-content.vue
+  s_4711f22539a1a2::t_156443ec711ac4 1-279
+.trae/skills/element-plus-helper/references/examples/examples/cascader/custom-header-footer.vue
+  s_4711f22539a1a2::t_25d2096761f0a2 1-121
+.trae/skills/element-plus-helper/references/examples/examples/cascader/custom-suggestion-item.vue
+  s_4711f22539a1a2::t_6f3b83b3f4f61a 1-278
+.trae/skills/element-plus-helper/references/examples/examples/cascader/custom-tag.vue
+  s_4711f22539a1a2::t_a73adb4e5dfbc0 1-128
+.trae/skills/element-plus-helper/references/examples/examples/cascader/dynamic-loading.vue
+  s_4711f22539a1a2::t_50e02d78f10b2a 1-24
+.trae/skills/element-plus-helper/references/examples/examples/cascader/filterable.vue
+  s_4711f22539a1a2::t_22aae0f1a4b625 1-294
+.trae/skills/element-plus-helper/references/examples/examples/cascader/fit-input-width.vue
+  s_4711f22539a1a2::t_1718800fa4687d 1-80
+.trae/skills/element-plus-helper/references/examples/examples/cascader/last-level.vue
+  s_4711f22539a1a2::t_12a96b4e51429e 1-274
+.trae/skills/element-plus-helper/references/examples/examples/cascader/multiple-selection.vue
+  s_4711f22539a1a2::t_2df09f81b466bb 1-119
+.trae/skills/element-plus-helper/references/examples/examples/cascader/option-disabling.vue
+  s_4711f22539a1a2::t_89f899d4d43495 1-275
+.trae/skills/element-plus-helper/references/examples/examples/cascader/panel.vue
+  s_4711f22539a1a2::t_0f0475ec1f66e3 1-274
+.trae/skills/element-plus-helper/references/examples/examples/cascader/show-checked-strategy.vue
+  s_4711f22539a1a2::t_d167da0496cd30 1-110
+.trae/skills/element-plus-helper/references/examples/examples/cascader/virtual-scroll.vue
+  s_4711f22539a1a2::t_529d2461761563 1-58
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/basic.vue
+  s_4711f22539a1a2::t_9dd67f01e13041 1-25
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/button-style.vue
+  s_4711f22539a1a2::t_821a105f156e90 1-51
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/disabled.vue
+  s_4711f22539a1a2::t_d30b6eac496308 1-11
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/grouping.vue
+  s_4711f22539a1a2::t_2e930437dfb911 1-19
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/intermediate.vue
+  s_4711f22539a1a2::t_3fbf9825f75d03 1-38
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/limitation.vue
+  s_4711f22539a1a2::t_8295de559e93e1 1-14
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/options.vue
+  s_4711f22539a1a2::t_1057826a4e3e72 1-21
+.trae/skills/element-plus-helper/references/examples/examples/checkbox/with-border.vue
+  s_4711f22539a1a2::t_4ca0237b01a15e 1-32
+.trae/skills/element-plus-helper/references/examples/examples/collapse/accordion.vue
+  s_4711f22539a1a2::t_946a0065d9660b 1-56
+.trae/skills/element-plus-helper/references/examples/examples/collapse/basic.vue
+  s_4711f22539a1a2::t_6206878e039117 1-61
+.trae/skills/element-plus-helper/references/examples/examples/collapse/custom-icon-position.vue
+  s_4711f22539a1a2::t_394ba3e8082b91 1-59
+.trae/skills/element-plus-helper/references/examples/examples/collapse/custom-icon.vue
+  s_4711f22539a1a2::t_92f941604bc373 1-74
+.trae/skills/element-plus-helper/references/examples/examples/collapse/customization.vue
+  s_4711f22539a1a2::t_5dbb0c5f9b87ae 1-74
+.trae/skills/element-plus-helper/references/examples/examples/collapse/prevent-collapsing.vue
+  s_4711f22539a1a2::t_873645c95712f0 1-79
+.trae/skills/element-plus-helper/references/examples/examples/color-picker-panel/alpha.vue
+  s_4711f22539a1a2::t_079a894a8c959f 1-9
+.trae/skills/element-plus-helper/references/examples/examples/color-picker-panel/basic.vue
+  s_4711f22539a1a2::t_d3e291771b8c6a 1-9
+.trae/skills/element-plus-helper/references/examples/examples/color-picker-panel/border.vue
+  s_4711f22539a1a2::t_88c12c2ee22cee 1-30
+.trae/skills/element-plus-helper/references/examples/examples/color-picker-panel/disabled.vue
+  s_4711f22539a1a2::t_e294a4f76b01cb 1-23
+.trae/skills/element-plus-helper/references/examples/examples/color-picker-panel/predefined-color.vue
+  s_4711f22539a1a2::t_72d74991e16a43 1-29
+.trae/skills/element-plus-helper/references/examples/examples/color-picker/alpha.vue
+  s_4711f22539a1a2::t_accc6f4ec0b930 1-9
+.trae/skills/element-plus-helper/references/examples/examples/color-picker/basic.vue
+  s_4711f22539a1a2::t_097729882d3bc0 1-28
+.trae/skills/element-plus-helper/references/examples/examples/color-picker/predefined-color.vue
+  s_4711f22539a1a2::t_a534b614db2f15 1-25
+.trae/skills/element-plus-helper/references/examples/examples/color-picker/sizes.vue
+  s_4711f22539a1a2::t_8509f4dd49ec17 1-19
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/button.vue
+  s_4711f22539a1a2::t_12dd2cdfd9bf3a 1-40
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/card.vue
+  s_4711f22539a1a2::t_55a36bc92d6ee8 1-24
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/dialog.vue
+  s_4711f22539a1a2::t_49c338294269f7 1-213
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/empty-values.vue
+  s_4711f22539a1a2::t_91a18d15c27798 1-69
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/link.vue
+  s_4711f22539a1a2::t_c8fd6e3d7a6484 1-40
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/message.vue
+  s_4711f22539a1a2::t_96ab820fdce6b7 1-22
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/table.vue
+  s_4711f22539a1a2::t_7eca270432124e 1-77
+.trae/skills/element-plus-helper/references/examples/examples/config-provider/usage.vue
+  s_4711f22539a1a2::t_465600eee3b87e 1-24
+.trae/skills/element-plus-helper/references/examples/examples/container/common-layout.scss
+  s_4711f22539a1a2::t_5f342fda13b566 1-31
+.trae/skills/element-plus-helper/references/examples/examples/container/example.vue
+  s_4711f22539a1a2::t_534134fc8edadc 1-128
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-ahm.vue
+  s_4711f22539a1a2::t_df33beba4bee58 1-11
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-ahmf.vue
+  s_4711f22539a1a2::t_3b776984790e13 1-12
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-am.vue
+  s_4711f22539a1a2::t_75bee747f81e0e 1-9
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-ham.vue
+  s_4711f22539a1a2::t_61480da8f06341 1-11
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-hamf.vue
+  s_4711f22539a1a2::t_d4013752e8334c 1-14
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-hm.vue
+  s_4711f22539a1a2::t_a60089b2ced8f0 1-8
+.trae/skills/element-plus-helper/references/examples/examples/container/layout-hmf.vue
+  s_4711f22539a1a2::t_c7b759a7eef806 1-9
+.trae/skills/element-plus-helper/references/examples/examples/date-picker-panel/all-types.vue
+  s_4711f22539a1a2::t_b2bd16fde0e64b 1-51
+.trae/skills/element-plus-helper/references/examples/examples/date-picker-panel/basic.vue
+  s_4711f22539a1a2::t_426ca61b4d0e03 1-11
+.trae/skills/element-plus-helper/references/examples/examples/date-picker-panel/border.vue
+  s_4711f22539a1a2::t_98d8c914d44772 1-45
+.trae/skills/element-plus-helper/references/examples/examples/date-picker-panel/disabled.vue
+  s_4711f22539a1a2::t_2654b6c9e59413 1-17
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/custom-content.vue
+  s_4711f22539a1a2::t_ee5bddad6c4cba 1-117
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/custom-icon.vue
+  s_4711f22539a1a2::t_4c870abb180e99 1-360
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/custom-prefix-icon.vue
+  s_4711f22539a1a2::t_6d4dbbd6f38cfa 1-49
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/date-formats.vue
+  s_4711f22539a1a2::t_d405455fdb2213 1-106
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/date-range.vue
+  s_4711f22539a1a2::t_424dfed7cb3328 1-117
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/default-time.vue
+  s_4711f22539a1a2::t_32322d955212a7 1-43
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/default-value.vue
+  s_4711f22539a1a2::t_8d5dbb57c125e4 1-75
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/enter-date.vue
+  s_4711f22539a1a2::t_d515434449a9df 1-107
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/month-range.vue
+  s_4711f22539a1a2::t_b336a28d316caa 1-99
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/other-measurements.vue
+  s_4711f22539a1a2::t_66da1193ffffed 1-142
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/quarter-range.vue
+  s_4711f22539a1a2::t_cdd465f42c43f8 1-105
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/single-panel.vue
+  s_4711f22539a1a2::t_3f159516277e1e 1-95
+.trae/skills/element-plus-helper/references/examples/examples/date-picker/year-range.vue
+  s_4711f22539a1a2::t_aeaa096d5896c5 1-102
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/custom-icon.vue
+  s_4711f22539a1a2::t_dedb5518f222c9 1-162
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/date-and-time-formats-panel.vue
+  s_4711f22539a1a2::t_660cbf789a1a03 1-78
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/date-and-time-formats.vue
+  s_4711f22539a1a2::t_81edad7866fbbf 1-90
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/date-and-time-range.vue
+  s_4711f22539a1a2::t_5645f393d8a99b 1-114
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/date-and-time.vue
+  s_4711f22539a1a2::t_9c7d838863396a 1-108
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/default-time.vue
+  s_4711f22539a1a2::t_7584cd861fc820 1-88
+.trae/skills/element-plus-helper/references/examples/examples/datetime-picker/single-panel.vue
+  s_4711f22539a1a2::t_dac9970eb76c7e 1-38
+.trae/skills/element-plus-helper/references/examples/examples/descriptions/basic-usage.vue
+  s_4711f22539a1a2::t_dc71eb33d623c2 1-13
+.trae/skills/element-plus-helper/references/examples/examples/descriptions/customized-style.vue
+  s_4711f22539a1a2::t_a121d57d1bc5a4 1-35
+.trae/skills/element-plus-helper/references/examples/examples/descriptions/rowspan.vue
+  s_4711f22539a1a2::t_2a346e8a80f0d5 1-52
+.trae/skills/element-plus-helper/references/examples/examples/descriptions/sizes.vue
+  s_4711f22539a1a2::t_f462f1657c6e1c 1-144
+.trae/skills/element-plus-helper/references/examples/examples/descriptions/vertical-list.vue
+  s_4711f22539a1a2::t_919aaa3f5df629 1-68
+.trae/skills/element-plus-helper/references/examples/examples/dialog/align-center.vue
+  s_4711f22539a1a2::t_369249ae3d630f 1-28
+.trae/skills/element-plus-helper/references/examples/examples/dialog/basic-usage.vue
+  s_4711f22539a1a2::t_440afac204164f 1-39
+.trae/skills/element-plus-helper/references/examples/examples/dialog/centered-content.vue
+  s_4711f22539a1a2::t_d363eb85f6ddfd 1-26
+.trae/skills/element-plus-helper/references/examples/examples/dialog/custom-animation.vue
+  s_4711f22539a1a2::t_b299a40436e2a3 1-159
+.trae/skills/element-plus-helper/references/examples/examples/dialog/customization-content.vue
+  s_4711f22539a1a2::t_363cfe7039b55c 1-83
+.trae/skills/element-plus-helper/references/examples/examples/dialog/customization-header.vue
+  s_4711f22539a1a2::t_90bf4ef1975746 1-34
+.trae/skills/element-plus-helper/references/examples/examples/dialog/destroy-on-close.vue
+  s_4711f22539a1a2::t_7474d3e4db3b3b 1-35
+.trae/skills/element-plus-helper/references/examples/examples/dialog/draggable-dialog.vue
+  s_4711f22539a1a2::t_62f96ca1d215f3 1-79
+.trae/skills/element-plus-helper/references/examples/examples/dialog/events.vue
+  s_4711f22539a1a2::t_e4512f75ade241 1-37
+.trae/skills/element-plus-helper/references/examples/examples/dialog/fullscreen.vue
+  s_4711f22539a1a2::t_cf31793a0f4ac6 1-23
+.trae/skills/element-plus-helper/references/examples/examples/dialog/modal.vue
+  s_4711f22539a1a2::t_6e6ff22595a858 1-23
+.trae/skills/element-plus-helper/references/examples/examples/dialog/nested-dialog.vue
+  s_4711f22539a1a2::t_f3e17abd2a0d8f 1-32
+.trae/skills/element-plus-helper/references/examples/examples/divider/basic-usage.vue
+  s_4711f22539a1a2::t_66fe5be8daf852 1-13
+.trae/skills/element-plus-helper/references/examples/examples/divider/custom-content.vue
+  s_4711f22539a1a2::t_ea576b7e06a5e7 1-19
+.trae/skills/element-plus-helper/references/examples/examples/divider/line-dashed.vue
+  s_4711f22539a1a2::t_84fe57b5d6620b 1-11
+.trae/skills/element-plus-helper/references/examples/examples/divider/vertical-divider.vue
+  s_4711f22539a1a2::t_3ba1300f436190 1-9
+.trae/skills/element-plus-helper/references/examples/examples/drawer/basic-usage.vue
+  s_4711f22539a1a2::t_9c71b26b3667e3 1-78
+.trae/skills/element-plus-helper/references/examples/examples/drawer/customization-content.vue
+  s_4711f22539a1a2::t_24640e56edce1c 1-131
+.trae/skills/element-plus-helper/references/examples/examples/drawer/customization-header.vue
+  s_4711f22539a1a2::t_432c38a9d8f412 1-22
+.trae/skills/element-plus-helper/references/examples/examples/drawer/modal.vue
+  s_4711f22539a1a2::t_e5d26372ccc306 1-23
+.trae/skills/element-plus-helper/references/examples/examples/drawer/nested-drawer.vue
+  s_4711f22539a1a2::t_1106fbd33a73ad 1-35
+.trae/skills/element-plus-helper/references/examples/examples/drawer/no-title.vue
+  s_4711f22539a1a2::t_a3af0f2b08aaae 1-13
+.trae/skills/element-plus-helper/references/examples/examples/drawer/resizable.vue
+  s_4711f22539a1a2::t_fddf528c54cc91 1-21
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/basic-usage.vue
+  s_4711f22539a1a2::t_f3b2625f985f73 1-32
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/command-event.vue
+  s_4711f22539a1a2::t_482d82033ae483 1-34
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/dropdown-methods.vue
+  s_4711f22539a1a2::t_331607e3420b70 1-62
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/how-to-trigger.vue
+  s_4711f22539a1a2::t_097a8230b41a22 1-86
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/menu-hiding-behavior.vue
+  s_4711f22539a1a2::t_5c4e9e3e10cd63 1-33
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/placements.vue
+  s_4711f22539a1a2::t_f1b80f2dc6992a 1-64
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/sizes.vue
+  s_4711f22539a1a2::t_4dfc930f1e1894 1-43
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/triggering-element.vue
+  s_4711f22539a1a2::t_a4d635ac14f97a 1-51
+.trae/skills/element-plus-helper/references/examples/examples/dropdown/virtual-trigger.vue
+  s_4711f22539a1a2::t_f68d7c0a045850 1-83
+.trae/skills/element-plus-helper/references/examples/examples/empty/basic-usage.vue
+  s_4711f22539a1a2::t_1912ee089c3cd8 1-3
+.trae/skills/element-plus-helper/references/examples/examples/empty/bottom-content.vue
+  s_4711f22539a1a2::t_1713c12da59a9b 1-5
+.trae/skills/element-plus-helper/references/examples/examples/empty/custom-image.vue
+  s_4711f22539a1a2::t_2ee2cbb2f14827 1-5
+.trae/skills/element-plus-helper/references/examples/examples/empty/image-size.vue
+  s_4711f22539a1a2::t_f65584ee2757a5 1-3
+.trae/skills/element-plus-helper/references/examples/examples/form/accessibility.vue
+  s_4711f22539a1a2::t_1ccf2896c0c092 1-49
+.trae/skills/element-plus-helper/references/examples/examples/form/alignment.vue
+  s_4711f22539a1a2::t_dff959dcbd7547 1-50
+.trae/skills/element-plus-helper/references/examples/examples/form/basic-form.vue
+  s_4711f22539a1a2::t_2b5d14765098cc 1-85
+.trae/skills/element-plus-helper/references/examples/examples/form/custom-validation.vue
+  s_4711f22539a1a2::t_12939095dfd87c 1-105
+.trae/skills/element-plus-helper/references/examples/examples/form/form-items.vue
+  s_4711f22539a1a2::t_4753c1ad463866 1-104
+.trae/skills/element-plus-helper/references/examples/examples/form/inline-form.vue
+  s_4711f22539a1a2::t_95eedab6d2001b 1-52
+.trae/skills/element-plus-helper/references/examples/examples/form/number-validate.vue
+  s_4711f22539a1a2::t_481bcd1fd591df 1-56
+.trae/skills/element-plus-helper/references/examples/examples/form/size-control.vue
+  s_4711f22539a1a2::t_c95df9331e6d59 1-105
+.trae/skills/element-plus-helper/references/examples/examples/form/validation.vue
+  s_4711f22539a1a2::t_6e61b2245037b7 1-207
+.trae/skills/element-plus-helper/references/examples/examples/image/basic-usage.vue
+  s_4711f22539a1a2::t_c712c041523af7 1-44
+.trae/skills/element-plus-helper/references/examples/examples/image/custom-progress.vue
+  s_4711f22539a1a2::t_8aa1914188fba9 1-28
+.trae/skills/element-plus-helper/references/examples/examples/image/custom-toolbar.vue
+  s_4711f22539a1a2::t_e5793de2a7cd75 1-83
+.trae/skills/element-plus-helper/references/examples/examples/image/image-preview.vue
+  s_4711f22539a1a2::t_03620de688000f 1-42
+.trae/skills/element-plus-helper/references/examples/examples/image/lazy-load.vue
+  s_4711f22539a1a2::t_295021b8df7aaa 1-32
+.trae/skills/element-plus-helper/references/examples/examples/image/load-failed.vue
+  s_4711f22539a1a2::t_aa5a19edff06f9 1-82
+.trae/skills/element-plus-helper/references/examples/examples/image/manually-preview.vue
+  s_4711f22539a1a2::t_95035493c69b6a 1-52
+.trae/skills/element-plus-helper/references/examples/examples/image/placeholder.vue
+  s_4711f22539a1a2::t_52319f780032c8 1-59
+.trae/skills/element-plus-helper/references/examples/examples/infinite-scroll/basic.vue
+  s_4711f22539a1a2::t_b11cdd978c75a7 1-35
+.trae/skills/element-plus-helper/references/examples/examples/infinite-scroll/disable-loading.vue
+  s_4711f22539a1a2::t_7bf93a18b6dc40 1-53
+.trae/skills/element-plus-helper/references/examples/examples/input-number/basic.vue
+  s_4711f22539a1a2::t_0449240a883dc3 1-12
+.trae/skills/element-plus-helper/references/examples/examples/input-number/controlled.vue
+  s_4711f22539a1a2::t_aef945c4620859 1-36
+.trae/skills/element-plus-helper/references/examples/examples/input-number/custom.vue
+  s_4711f22539a1a2::t_258061c92697cc 1-41
+.trae/skills/element-plus-helper/references/examples/examples/input-number/disabled.vue
+  s_4711f22539a1a2::t_6aceaba56829de 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-number/formatter.vue
+  s_4711f22539a1a2::t_40524f6f7c8690 1-13
+.trae/skills/element-plus-helper/references/examples/examples/input-number/precision.vue
+  s_4711f22539a1a2::t_98bbcadf1a8c11 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-number/size.vue
+  s_4711f22539a1a2::t_32d6f611f330d5 1-15
+.trae/skills/element-plus-helper/references/examples/examples/input-number/step-strictly.vue
+  s_4711f22539a1a2::t_9e32493aa17fa5 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-number/steps.vue
+  s_4711f22539a1a2::t_b305b65d4b3fc1 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-number/with-prefix-suffix.vue
+  s_4711f22539a1a2::t_17b9f58d46a3c4 1-20
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/basic.vue
+  s_4711f22539a1a2::t_9cf41d9726c663 1-12
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/custom-length.vue
+  s_4711f22539a1a2::t_9a93c4054da070 1-21
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/disabled.vue
+  s_4711f22539a1a2::t_0c2f4ce53ff31a 1-43
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/mask.vue
+  s_4711f22539a1a2::t_8a7c99b2367a37 1-12
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/separator.vue
+  s_4711f22539a1a2::t_90b759dca942ab 1-25
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/sizes.vue
+  s_4711f22539a1a2::t_36d75c67a7cbcb 1-38
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/types.vue
+  s_4711f22539a1a2::t_3fcaeefbd48809 1-38
+.trae/skills/element-plus-helper/references/examples/examples/input-otp/validator.vue
+  s_4711f22539a1a2::t_4c84d606980696 1-40
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/basic.vue
+  s_4711f22539a1a2::t_7b1ff4fd4c597d 1-13
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/clear-icon.vue
+  s_4711f22539a1a2::t_d47c020fe656e3 1-15
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/clearable.vue
+  s_4711f22539a1a2::t_23634f1108560f 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/collapse.vue
+  s_4711f22539a1a2::t_fd5c529118a944 1-36
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/delimiter.vue
+  s_4711f22539a1a2::t_00ad39ea33752b 1-14
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/disabled.vue
+  s_4711f22539a1a2::t_9a4f3533439524 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/draggable.vue
+  s_4711f22539a1a2::t_9d565e29ec74d4 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/max.vue
+  s_4711f22539a1a2::t_d267462d79d519 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/prefix-suffix.vue
+  s_4711f22539a1a2::t_22fe0ef94d7737 1-17
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/size.vue
+  s_4711f22539a1a2::t_285926b2aa25c6 1-13
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/tag.vue
+  s_4711f22539a1a2::t_fd65b44fdef5d6 1-42
+.trae/skills/element-plus-helper/references/examples/examples/input-tag/trigger.vue
+  s_4711f22539a1a2::t_15fa9cfe394ffc 1-16
+.trae/skills/element-plus-helper/references/examples/examples/input/auto-sizing-textarea.vue
+  s_4711f22539a1a2::t_4d89007f4d1d4b 1-24
+.trae/skills/element-plus-helper/references/examples/examples/input/basic.vue
+  s_4711f22539a1a2::t_e2dbf8d2c169d4 1-9
+.trae/skills/element-plus-helper/references/examples/examples/input/clear-icon.vue
+  s_4711f22539a1a2::t_83b323f6ff1c6b 1-33
+.trae/skills/element-plus-helper/references/examples/examples/input/clearable.vue
+  s_4711f22539a1a2::t_ce37a97beb9fa4 1-32
+.trae/skills/element-plus-helper/references/examples/examples/input/count-graphemes.vue
+  s_4711f22539a1a2::t_04fb0f725f4e6a 1-40
+.trae/skills/element-plus-helper/references/examples/examples/input/disabled.vue
+  s_4711f22539a1a2::t_dd762681720451 1-14
+.trae/skills/element-plus-helper/references/examples/examples/input/formatter.vue
+  s_4711f22539a1a2::t_6f7e796abab22c 1-15
+.trae/skills/element-plus-helper/references/examples/examples/input/length-limiting.vue
+  s_4711f22539a1a2::t_35fbf1d5b7acfd 1-46
+.trae/skills/element-plus-helper/references/examples/examples/input/mixed-input.vue
+  s_4711f22539a1a2::t_885c8ff203bdcf 1-74
+.trae/skills/element-plus-helper/references/examples/examples/input/password.vue
+  s_4711f22539a1a2::t_c487e215841f9e 1-40
+.trae/skills/element-plus-helper/references/examples/examples/input/textarea.vue
+  s_4711f22539a1a2::t_f9fdeb0767908d 1-15
+.trae/skills/element-plus-helper/references/examples/examples/input/various-size.vue
+  s_4711f22539a1a2::t_1d67b8b70b7832 1-74
+.trae/skills/element-plus-helper/references/examples/examples/input/with-icon.vue
+  s_4711f22539a1a2::t_56c6d6c556166e 1-91
+.trae/skills/element-plus-helper/references/examples/examples/layout/alignment.vue
+  s_4711f22539a1a2::t_a7110f6b1fc667 1-49
+.trae/skills/element-plus-helper/references/examples/examples/layout/basic-layout.vue
+  s_4711f22539a1a2::t_e59755ebfa241d 1-79
+.trae/skills/element-plus-helper/references/examples/examples/layout/column-offset.vue
+  s_4711f22539a1a2::t_97048653417637 1-38
+.trae/skills/element-plus-helper/references/examples/examples/layout/column-spacing.vue
+  s_4711f22539a1a2::t_e8e19871cab512 1-25
+.trae/skills/element-plus-helper/references/examples/examples/layout/hybrid-layout.vue
+  s_4711f22539a1a2::t_afa2012bdca65a 1-34
+.trae/skills/element-plus-helper/references/examples/examples/layout/index.scss
+  s_4711f22539a1a2::t_30eb5c4f1c1f39 1-30
+.trae/skills/element-plus-helper/references/examples/examples/layout/responsive-layout.vue
+  s_4711f22539a1a2::t_54b8cacc347dc8 1-27
+.trae/skills/element-plus-helper/references/examples/examples/link/basic.vue
+  s_4711f22539a1a2::t_fb5fad9257ec4c 1-16
+.trae/skills/element-plus-helper/references/examples/examples/link/disabled.vue
+  s_4711f22539a1a2::t_7356491ec25ad0 1-16
+.trae/skills/element-plus-helper/references/examples/examples/link/underline.vue
+  s_4711f22539a1a2::t_b1bf6c9ab73219 1-14
+.trae/skills/element-plus-helper/references/examples/examples/link/with-icon.vue
+  s_4711f22539a1a2::t_6e4b1d08c6019a 1-18
+.trae/skills/element-plus-helper/references/examples/examples/loading/basic.vue
+  s_4711f22539a1a2::t_9b2d8bc991691a 1-40
+.trae/skills/element-plus-helper/references/examples/examples/loading/customization.vue
+  s_4711f22539a1a2::t_ad7088a4b32a59 1-66
+.trae/skills/element-plus-helper/references/examples/examples/loading/fullscreen.vue
+  s_4711f22539a1a2::t_0251b45536b5b6 1-34
+.trae/skills/element-plus-helper/references/examples/examples/mention/basic.vue
+  s_4711f22539a1a2::t_708af3349d06e2 1-33
+.trae/skills/element-plus-helper/references/examples/examples/mention/form.vue
+  s_4711f22539a1a2::t_36ab295cafddf3 1-77
+.trae/skills/element-plus-helper/references/examples/examples/mention/label.vue
+  s_4711f22539a1a2::t_9f16fafd4b819c 1-40
+.trae/skills/element-plus-helper/references/examples/examples/mention/loading.vue
+  s_4711f22539a1a2::t_4edc7f55a23100 1-40
+.trae/skills/element-plus-helper/references/examples/examples/mention/prefix.vue
+  s_4711f22539a1a2::t_321b53d0ef55ea 1-29
+.trae/skills/element-plus-helper/references/examples/examples/mention/props.vue
+  s_4711f22539a1a2::t_27e1a9a019ca4a 1-36
+.trae/skills/element-plus-helper/references/examples/examples/mention/textarea.vue
+  s_4711f22539a1a2::t_229b8bd5432db8 1-34
+.trae/skills/element-plus-helper/references/examples/examples/mention/whole.vue
+  s_4711f22539a1a2::t_567978a8f28ec0 1-47
+.trae/skills/element-plus-helper/references/examples/examples/menu/basic.vue
+  s_4711f22539a1a2::t_5bb28893968f6c 1-60
+.trae/skills/element-plus-helper/references/examples/examples/menu/collapse.vue
+  s_4711f22539a1a2::t_2d79f5a0eed76a 1-69
+.trae/skills/element-plus-helper/references/examples/examples/menu/left-and-right.vue
+  s_4711f22539a1a2::t_9a6c1c580d8958 1-45
+.trae/skills/element-plus-helper/references/examples/examples/menu/popper-offset.vue
+  s_4711f22539a1a2::t_e234782baa3876 1-39
+.trae/skills/element-plus-helper/references/examples/examples/menu/vertical.vue
+  s_4711f22539a1a2::t_34b705955bc996 1-101
+.trae/skills/element-plus-helper/references/examples/examples/message-box/alert.vue
+  s_4711f22539a1a2::t_a01df0af797313 1-23
+.trae/skills/element-plus-helper/references/examples/examples/message-box/centered-content.vue
+  s_4711f22539a1a2::t_f5524153bf7b44 1-32
+.trae/skills/element-plus-helper/references/examples/examples/message-box/confirm.vue
+  s_4711f22539a1a2::t_1f51447dc87b9e 1-31
+.trae/skills/element-plus-helper/references/examples/examples/message-box/customization.vue
+  s_4711f22539a1a2::t_fa4dcd8b73fa96 1-40
+.trae/skills/element-plus-helper/references/examples/examples/message-box/customized-icon.vue
+  s_4711f22539a1a2::t_2b26b9407d2f2e 1-34
+.trae/skills/element-plus-helper/references/examples/examples/message-box/distinguishable-close-cancel.vue
+  s_4711f22539a1a2::t_4e80574e5845e0 1-36
+.trae/skills/element-plus-helper/references/examples/examples/message-box/draggable.vue
+  s_4711f22539a1a2::t_ba560d9e0b3003 1-101
+.trae/skills/element-plus-helper/references/examples/examples/message-box/prompt.vue
+  s_4711f22539a1a2::t_9bb6916b01ea26 1-29
+.trae/skills/element-plus-helper/references/examples/examples/message-box/use-html.vue
+  s_4711f22539a1a2::t_8bdfff75130dfc 1-17
+.trae/skills/element-plus-helper/references/examples/examples/message-box/use-vnode-with-action-handlers.vue
+  s_4711f22539a1a2::t_b2148f3fc6b491 1-69
+.trae/skills/element-plus-helper/references/examples/examples/message-box/use-vnode.vue
+  s_4711f22539a1a2::t_06ba70df6a9f2b 1-36
+.trae/skills/element-plus-helper/references/examples/examples/message/basic.vue
+  s_4711f22539a1a2::t_9e5537109f2ff1 1-26
+.trae/skills/element-plus-helper/references/examples/examples/message/closable.vue
+  s_4711f22539a1a2::t_23bb34ca247763 1-58
+.trae/skills/element-plus-helper/references/examples/examples/message/different-types.vue
+  s_4711f22539a1a2::t_74e16ce42277f3 1-35
+.trae/skills/element-plus-helper/references/examples/examples/message/grouping.vue
+  s_4711f22539a1a2::t_42751ac7b292f3 1-15
+.trae/skills/element-plus-helper/references/examples/examples/message/placement.vue
+  s_4711f22539a1a2::t_e2c5708231f591 1-71
+.trae/skills/element-plus-helper/references/examples/examples/message/plain.vue
+  s_4711f22539a1a2::t_7b038b7d80f86c 1-49
+.trae/skills/element-plus-helper/references/examples/examples/message/raw-html.vue
+  s_4711f22539a1a2::t_ca2007d0c4d98e 1-14
+.trae/skills/element-plus-helper/references/examples/examples/notification/basic.vue
+  s_4711f22539a1a2::t_cebff8acaa411a 1-30
+.trae/skills/element-plus-helper/references/examples/examples/notification/different-types.vue
+  s_4711f22539a1a2::t_024e2ece8905c3 1-53
+.trae/skills/element-plus-helper/references/examples/examples/notification/no-close.vue
+  s_4711f22539a1a2::t_19baa865b9f766 1-15
+.trae/skills/element-plus-helper/references/examples/examples/notification/offsetting.vue
+  s_4711f22539a1a2::t_b6982fd77230ec 1-15
+.trae/skills/element-plus-helper/references/examples/examples/notification/positioning.vue
+  s_4711f22539a1a2::t_4380e478e7b5d4 1-43
+.trae/skills/element-plus-helper/references/examples/examples/notification/progress-bar.vue
+  s_4711f22539a1a2::t_f8325f72a15f97 1-50
+.trae/skills/element-plus-helper/references/examples/examples/notification/raw-html.vue
+  s_4711f22539a1a2::t_2df91572b6f044 1-15
+.trae/skills/element-plus-helper/references/examples/examples/notification/use-vnode.vue
+  s_4711f22539a1a2::t_120e91dcddddab 1-36
+.trae/skills/element-plus-helper/references/examples/examples/page-header/additional-sections.vue
+  s_4711f22539a1a2::t_d69b8af1c57ef2 1-24
+.trae/skills/element-plus-helper/references/examples/examples/page-header/basic.vue
+  s_4711f22539a1a2::t_82eb36db30c185 1-13
+.trae/skills/element-plus-helper/references/examples/examples/page-header/breadcrumb.vue
+  s_4711f22539a1a2::t_8393cda0c97b5b 1-18
+.trae/skills/element-plus-helper/references/examples/examples/page-header/complete.vue
+  s_4711f22539a1a2::t_51d533e8a499c2 1-69
+.trae/skills/element-plus-helper/references/examples/examples/page-header/custom-icon.vue
+  s_4711f22539a1a2::t_7be13c601da956 1-11
+.trae/skills/element-plus-helper/references/examples/examples/page-header/main-content.vue
+  s_4711f22539a1a2::t_1f67397284c960 1-11
+.trae/skills/element-plus-helper/references/examples/examples/page-header/no-icon.vue
+  s_4711f22539a1a2::t_dd80b826be885e 1-7
+.trae/skills/element-plus-helper/references/examples/examples/pagination/auto-hide-pagination.vue
+  s_4711f22539a1a2::t_c52ab3db07f519 1-17
+.trae/skills/element-plus-helper/references/examples/examples/pagination/background-color.vue
+  s_4711f22539a1a2::t_09c483588a341e 1-3
+.trae/skills/element-plus-helper/references/examples/examples/pagination/basic-usage.vue
+  s_4711f22539a1a2::t_d2f7b81cd5ee98 1-19
+.trae/skills/element-plus-helper/references/examples/examples/pagination/more-elements.vue
+  s_4711f22539a1a2::t_f39b4776fc1f9a 1-111
+.trae/skills/element-plus-helper/references/examples/examples/pagination/number-of-pagers.vue
+  s_4711f22539a1a2::t_2ad424c40e3a35 1-8
+.trae/skills/element-plus-helper/references/examples/examples/pagination/small-pagination.vue
+  s_4711f22539a1a2::t_2a91965eef9d9e 1-10
+.trae/skills/element-plus-helper/references/examples/examples/popconfirm/basic-usage.vue
+  s_4711f22539a1a2::t_790fcb8471156a 1-7
+.trae/skills/element-plus-helper/references/examples/examples/popconfirm/customize.vue
+  s_4711f22539a1a2::t_e207a6c9053be7 1-34
+.trae/skills/element-plus-helper/references/examples/examples/popconfirm/placement.vue
+  s_4711f22539a1a2::t_69da8e86295308 1-139
+.trae/skills/element-plus-helper/references/examples/examples/popconfirm/trigger-event.vue
+  s_4711f22539a1a2::t_f5d5112806ce7d 1-26
+.trae/skills/element-plus-helper/references/examples/examples/popover/basic-usage.vue
+  s_4711f22539a1a2::t_c75d0a6e333465 1-76
+.trae/skills/element-plus-helper/references/examples/examples/popover/directive-usage.vue
+  s_4711f22539a1a2::t_7adffa7e53e4ba 1-27
+.trae/skills/element-plus-helper/references/examples/examples/popover/nested-information.vue
+  s_4711f22539a1a2::t_9ea3b93c6d3296 1-79
+.trae/skills/element-plus-helper/references/examples/examples/popover/nested-operation.vue
+  s_4711f22539a1a2::t_56af6f67a097af 1-20
+.trae/skills/element-plus-helper/references/examples/examples/popover/placement.vue
+  s_4711f22539a1a2::t_3ce0084c3ab01d 1-134
+.trae/skills/element-plus-helper/references/examples/examples/popover/virtual-triggering.vue
+  s_4711f22539a1a2::t_8138fa7ce2a8ce 1-28
+.trae/skills/element-plus-helper/references/examples/examples/progress/circular-progress-bar.vue
+  s_4711f22539a1a2::t_a67ad895f8c357 1-15
+.trae/skills/element-plus-helper/references/examples/examples/progress/custom-color.vue
+  s_4711f22539a1a2::t_99b063709df743 1-61
+.trae/skills/element-plus-helper/references/examples/examples/progress/customized-content.vue
+  s_4711f22539a1a2::t_56a3fd33233985 1-48
+.trae/skills/element-plus-helper/references/examples/examples/progress/dashboard-progress-bar.vue
+  s_4711f22539a1a2::t_e564c1bf7ef29e 1-56
+.trae/skills/element-plus-helper/references/examples/examples/progress/indeterminate-progress.vue
+  s_4711f22539a1a2::t_9a7d165c968eee 1-30
+.trae/skills/element-plus-helper/references/examples/examples/progress/internal-percentage.vue
+  s_4711f22539a1a2::t_388876d0df9228 1-30
+.trae/skills/element-plus-helper/references/examples/examples/progress/linear-progress-bar.vue
+  s_4711f22539a1a2::t_4a09b9360edf60 1-20
+.trae/skills/element-plus-helper/references/examples/examples/progress/striped-progress.vue
+  s_4711f22539a1a2::t_938c34de250bfc 1-60
+.trae/skills/element-plus-helper/references/examples/examples/radio/basic-usage.vue
+  s_4711f22539a1a2::t_66fad4df71534d 1-28
+.trae/skills/element-plus-helper/references/examples/examples/radio/disabled.vue
+  s_4711f22539a1a2::t_4253f9ba1f8401 1-12
+.trae/skills/element-plus-helper/references/examples/examples/radio/options.vue
+  s_4711f22539a1a2::t_66e6d033b66ef7 1-25
+.trae/skills/element-plus-helper/references/examples/examples/radio/radio-button.vue
+  s_4711f22539a1a2::t_91d4de249f158c 1-32
+.trae/skills/element-plus-helper/references/examples/examples/radio/radio-group.vue
+  s_4711f22539a1a2::t_bffa9b9c9896f8 1-13
+.trae/skills/element-plus-helper/references/examples/examples/radio/with-borders.vue
+  s_4711f22539a1a2::t_dca78e86aad6cd 1-35
+.trae/skills/element-plus-helper/references/examples/examples/rate/allow-half.vue
+  s_4711f22539a1a2::t_e6cc77dbc1566f 1-9
+.trae/skills/element-plus-helper/references/examples/examples/rate/basic-usage.vue
+  s_4711f22539a1a2::t_083a3b71bf6125 1-38
+.trae/skills/element-plus-helper/references/examples/examples/rate/clearable.vue
+  s_4711f22539a1a2::t_0a922c86501928 1-9
+.trae/skills/element-plus-helper/references/examples/examples/rate/more-icons.vue
+  s_4711f22539a1a2::t_3d10460a045080 1-16
+.trae/skills/element-plus-helper/references/examples/examples/rate/readonly.vue
+  s_4711f22539a1a2::t_ec01e33a88b41b 1-15
+.trae/skills/element-plus-helper/references/examples/examples/rate/sizes.vue
+  s_4711f22539a1a2::t_6a51e3345d905f 1-13
+.trae/skills/element-plus-helper/references/examples/examples/rate/text.vue
+  s_4711f22539a1a2::t_c52cd5fe6979aa 1-13
+.trae/skills/element-plus-helper/references/examples/examples/result/basic-usage.vue
+  s_4711f22539a1a2::t_e115fad1a109a8 1-60
+.trae/skills/element-plus-helper/references/examples/examples/result/customized-content.vue
+  s_4711f22539a1a2::t_3ab63767d2bd4e 1-12
+.trae/skills/element-plus-helper/references/examples/examples/scrollbar/basic-usage.vue
+  s_4711f22539a1a2::t_66da5fe4367ed9 1-19
+.trae/skills/element-plus-helper/references/examples/examples/scrollbar/horizontal-scroll.vue
+  s_4711f22539a1a2::t_b57321d958f5fe 1-29
+.trae/skills/element-plus-helper/references/examples/examples/scrollbar/infinite-scroll.vue
+  s_4711f22539a1a2::t_efc6e24318a9ce 1-38
+.trae/skills/element-plus-helper/references/examples/examples/scrollbar/manual-scroll.vue
+  s_4711f22539a1a2::t_0e97744b42953e 1-58
+.trae/skills/element-plus-helper/references/examples/examples/scrollbar/max-height.vue
+  s_4711f22539a1a2::t_e36ee87becdd2a 1-38
+.trae/skills/element-plus-helper/references/examples/examples/segmented/basic.vue
+  s_4711f22539a1a2::t_f4dbe29eb8b042 1-15
+.trae/skills/element-plus-helper/references/examples/examples/segmented/block.vue
+  s_4711f22539a1a2::t_dc5cbe6e4c19c3 1-21
+.trae/skills/element-plus-helper/references/examples/examples/segmented/custom-content.vue
+  s_4711f22539a1a2::t_33c67270697ffe 1-61
+.trae/skills/element-plus-helper/references/examples/examples/segmented/custom-direction.vue
+  s_4711f22539a1a2::t_19541304cb81e1 1-98
+.trae/skills/element-plus-helper/references/examples/examples/segmented/custom-style.vue
+  s_4711f22539a1a2::t_9b1acb49c388be 1-21
+.trae/skills/element-plus-helper/references/examples/examples/segmented/disabled.vue
+  s_4711f22539a1a2::t_0db43e5df29d25 1-45
+.trae/skills/element-plus-helper/references/examples/examples/segmented/props.vue
+  s_4711f22539a1a2::t_ee436a5ff58dc2 1-49
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/allow-create.vue
+  s_4711f22539a1a2::t_74c7bc66477c59 1-58
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/basic-usage.vue
+  s_4711f22539a1a2::t_3dead3552bf097 1-20
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/clearable.vue
+  s_4711f22539a1a2::t_c4522aeffbf27b 1-30
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-footer.vue
+  s_4711f22539a1a2::t_93040be8a25a4f 1-81
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-header.vue
+  s_4711f22539a1a2::t_e345637169af0a 1-70
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-label.vue
+  s_4711f22539a1a2::t_5f51a1b5116d9b 1-44
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-loading.vue
+  s_4711f22539a1a2::t_1ca2cfb422e2b2 1-220
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-tag.vue
+  s_4711f22539a1a2::t_2d20f87ac7581d 1-65
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/custom-width.vue
+  s_4711f22539a1a2::t_9beef0e31fbc43 1-43
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/customized-option.vue
+  s_4711f22539a1a2::t_f4b95de20e6c38 1-29
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/disabled.vue
+  s_4711f22539a1a2::t_953859f98424c7 1-32
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/empty-values.vue
+  s_4711f22539a1a2::t_d0835eaedc37b3 1-35
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/filterable.vue
+  s_4711f22539a1a2::t_6818994fe96d2f 1-22
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/grouping.vue
+  s_4711f22539a1a2::t_2dd7e953056dfd 1-29
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/hide-extra-tags.vue
+  s_4711f22539a1a2::t_f154fe98f4b7de 1-52
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/multiple.vue
+  s_4711f22539a1a2::t_a667c5be72e99e 1-23
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/props.vue
+  s_4711f22539a1a2::t_0af2cc72d20715 1-26
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/remote-search.vue
+  s_4711f22539a1a2::t_7fe08c28349c33 1-118
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/size.vue
+  s_4711f22539a1a2::t_39ac7e431a064e 1-42
+.trae/skills/element-plus-helper/references/examples/examples/select-v2/use-valueKey.vue
+  s_4711f22539a1a2::t_263fe69d069abc 1-30
+.trae/skills/element-plus-helper/references/examples/examples/select/allow-create.vue
+  s_4711f22539a1a2::t_ba1569eff98b8d 1-39
+.trae/skills/element-plus-helper/references/examples/examples/select/basic-usage.vue
+  s_4711f22539a1a2::t_bf958c47595eed 1-39
+.trae/skills/element-plus-helper/references/examples/examples/select/clearable.vue
+  s_4711f22539a1a2::t_b8e70e9418d50f 1-43
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-footer.vue
+  s_4711f22539a1a2::t_2c3f14824c2e7e 1-89
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-header.vue
+  s_4711f22539a1a2::t_36b0a22edcc792 1-94
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-label.vue
+  s_4711f22539a1a2::t_7eabf41248df2b 1-71
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-loading.vue
+  s_4711f22539a1a2::t_95cbf2ccbc9c64 1-230
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-tag.vue
+  s_4711f22539a1a2::t_44545176143d6f 1-64
+.trae/skills/element-plus-helper/references/examples/examples/select/custom-template.vue
+  s_4711f22539a1a2::t_fd0b5ca4f3fe02 1-53
+.trae/skills/element-plus-helper/references/examples/examples/select/disabled-option.vue
+  s_4711f22539a1a2::t_866f5b259197f8 1-40
+.trae/skills/element-plus-helper/references/examples/examples/select/disabled.vue
+  s_4711f22539a1a2::t_9a5ae8f3619e3c 1-38
+.trae/skills/element-plus-helper/references/examples/examples/select/empty-values.vue
+  s_4711f22539a1a2::t_04098e2395ea6b 1-56
+.trae/skills/element-plus-helper/references/examples/examples/select/filterable.vue
+  s_4711f22539a1a2::t_ea60c68fdd0942 1-43
+.trae/skills/element-plus-helper/references/examples/examples/select/grouping.vue
+  s_4711f22539a1a2::t_edf65e800fe822 1-58
+.trae/skills/element-plus-helper/references/examples/examples/select/multiple.vue
+  s_4711f22539a1a2::t_5d65c6cdf7286e 1-103
+.trae/skills/element-plus-helper/references/examples/examples/select/options.vue
+  s_4711f22539a1a2::t_a0cf34260c46ff 1-47
+.trae/skills/element-plus-helper/references/examples/examples/select/remote-search.vue
+  s_4711f22539a1a2::t_a0f621d284ee6f 1-134
+.trae/skills/element-plus-helper/references/examples/examples/select/size.vue
+  s_4711f22539a1a2::t_fd2bb15d1858d7 1-67
+.trae/skills/element-plus-helper/references/examples/examples/select/value-key.vue
+  s_4711f22539a1a2::t_1edf83f2efd588 1-38
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/animation.vue
+  s_4711f22539a1a2::t_6bfe9075b7fbd5 1-3
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/avoiding-rendering-bouncing.vue
+  s_4711f22539a1a2::t_0704804ffabb66 1-55
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/basic-usage.vue
+  s_4711f22539a1a2::t_319fbd1e2d34df 1-9
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/configurable-rows.vue
+  s_4711f22539a1a2::t_df10650376a87c 1-3
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/customized-template.vue
+  s_4711f22539a1a2::t_a2e3240d80246a 1-20
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/initial-rendering-loading.vue
+  s_4711f22539a1a2::t_7e9afa5c9fac8e 1-55
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/leading-trailing-without-bouncing.vue
+  s_4711f22539a1a2::t_059eb3f5d60c02 1-55
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/loading-state.vue
+  s_4711f22539a1a2::t_fc034840556eb1 1-50
+.trae/skills/element-plus-helper/references/examples/examples/skeleton/rendering-with-data.vue
+  s_4711f22539a1a2::t_7079b58a4ab850 1-95
+.trae/skills/element-plus-helper/references/examples/examples/slider/basic-usage.vue
+  s_4711f22539a1a2::t_05f9da26eb355c 1-61
+.trae/skills/element-plus-helper/references/examples/examples/slider/discrete-values.vue
+  s_4711f22539a1a2::t_843fdc06ff6a64 1-42
+.trae/skills/element-plus-helper/references/examples/examples/slider/placement.vue
+  s_4711f22539a1a2::t_7cbce80c76d01b 1-35
+.trae/skills/element-plus-helper/references/examples/examples/slider/range-selection.vue
+  s_4711f22539a1a2::t_4d9015a0394c2e 1-23
+.trae/skills/element-plus-helper/references/examples/examples/slider/restrict-value.vue
+  s_4711f22539a1a2::t_060d8c8d2ec8a3 1-73
+.trae/skills/element-plus-helper/references/examples/examples/slider/show-marks.vue
+  s_4711f22539a1a2::t_0f4aec398d50dd 1-43
+.trae/skills/element-plus-helper/references/examples/examples/slider/sizes.vue
+  s_4711f22539a1a2::t_9aec2709e2f27e 1-27
+.trae/skills/element-plus-helper/references/examples/examples/slider/slider-with-input-box.vue
+  s_4711f22539a1a2::t_fbeb1bb499cd98 1-23
+.trae/skills/element-plus-helper/references/examples/examples/slider/vertical-mode.vue
+  s_4711f22539a1a2::t_8b2144a6042f84 1-23
+.trae/skills/element-plus-helper/references/examples/examples/space/alignment.vue
+  s_4711f22539a1a2::t_41b8b71311c377 1-41
+.trae/skills/element-plus-helper/references/examples/examples/space/auto-wrapping.vue
+  s_4711f22539a1a2::t_7fcf1c00a4ec91 1-7
+.trae/skills/element-plus-helper/references/examples/examples/space/basic.vue
+  s_4711f22539a1a2::t_f7fc4c5d048e0f 1-15
+.trae/skills/element-plus-helper/references/examples/examples/space/control-size.vue
+  s_4711f22539a1a2::t_0387e6b4f0ce24 1-31
+.trae/skills/element-plus-helper/references/examples/examples/space/customized-size.vue
+  s_4711f22539a1a2::t_4336c567598fe2 1-22
+.trae/skills/element-plus-helper/references/examples/examples/space/fill-ratio.vue
+  s_4711f22539a1a2::t_3a2662968a9b94 1-40
+.trae/skills/element-plus-helper/references/examples/examples/space/fill.vue
+  s_4711f22539a1a2::t_681dafdf7db055 1-24
+.trae/skills/element-plus-helper/references/examples/examples/space/literal-type-spacer.vue
+  s_4711f22539a1a2::t_124a81434572cd 1-13
+.trae/skills/element-plus-helper/references/examples/examples/space/vertical-layout.vue
+  s_4711f22539a1a2::t_0b11fb1e52d58e 1-15
+.trae/skills/element-plus-helper/references/examples/examples/space/vnode-type-spacer.vue
+  s_4711f22539a1a2::t_b116472c6c58ca 1-15
+.trae/skills/element-plus-helper/references/examples/examples/splitter/basic.vue
+  s_4711f22539a1a2::t_25b213cefb72d4 1-23
+.trae/skills/element-plus-helper/references/examples/examples/splitter/collapsible.vue
+  s_4711f22539a1a2::t_dbc8bf763df8f7 1-49
+.trae/skills/element-plus-helper/references/examples/examples/splitter/disableDrag.vue
+  s_4711f22539a1a2::t_bb3e21cb211c3c 1-41
+.trae/skills/element-plus-helper/references/examples/examples/splitter/lazy.vue
+  s_4711f22539a1a2::t_811d656f8199e9 1-26
+.trae/skills/element-plus-helper/references/examples/examples/splitter/size.vue
+  s_4711f22539a1a2::t_15783e5120c69d 1-48
+.trae/skills/element-plus-helper/references/examples/examples/splitter/vertical.vue
+  s_4711f22539a1a2::t_24611aa927dc34 1-23
+.trae/skills/element-plus-helper/references/examples/examples/statistic/basic.vue
+  s_4711f22539a1a2::t_e3b43a9250f60c 1-44
+.trae/skills/element-plus-helper/references/examples/examples/statistic/card.vue
+  s_4711f22539a1a2::t_28c6ef9ec4988b 1-148
+.trae/skills/element-plus-helper/references/examples/examples/statistic/countdown.vue
+  s_4711f22539a1a2::t_2ec1742015f88d 1-50
+.trae/skills/element-plus-helper/references/examples/examples/steps/basic.vue
+  s_4711f22539a1a2::t_341961e74e2b76 1-19
+.trae/skills/element-plus-helper/references/examples/examples/steps/centered.vue
+  s_4711f22539a1a2::t_98778c3db50255 1-7
+.trae/skills/element-plus-helper/references/examples/examples/steps/simple.vue
+  s_4711f22539a1a2::t_d2ccd4bba48cec 1-23
+.trae/skills/element-plus-helper/references/examples/examples/steps/vertical.vue
+  s_4711f22539a1a2::t_2f16f4617b3f5b 1-9
+.trae/skills/element-plus-helper/references/examples/examples/steps/with-description.vue
+  s_4711f22539a1a2::t_bb7ef27428ef29 1-7
+.trae/skills/element-plus-helper/references/examples/examples/steps/with-icon.vue
+  s_4711f22539a1a2::t_60d91b89e24645 1-11
+.trae/skills/element-plus-helper/references/examples/examples/steps/with-status.vue
+  s_4711f22539a1a2::t_1d7fe31328c5d9 1-12
+.trae/skills/element-plus-helper/references/examples/examples/switch/basic.vue
+  s_4711f22539a1a2::t_b06ab761a74f53 1-15
+.trae/skills/element-plus-helper/references/examples/examples/switch/custom-action-icon.vue
+  s_4711f22539a1a2::t_1ff7b01cfb104b 1-14
+.trae/skills/element-plus-helper/references/examples/examples/switch/custom-action-slot.vue
+  s_4711f22539a1a2::t_8f87de043f50ed 1-16
+.trae/skills/element-plus-helper/references/examples/examples/switch/custom-icons.vue
+  s_4711f22539a1a2::t_c5c642cbb40f42 1-20
+.trae/skills/element-plus-helper/references/examples/examples/switch/disabled.vue
+  s_4711f22539a1a2::t_e16371cf60d7f8 1-11
+.trae/skills/element-plus-helper/references/examples/examples/switch/extended-value-types.vue
+  s_4711f22539a1a2::t_244de8ca7375c1 1-16
+.trae/skills/element-plus-helper/references/examples/examples/switch/loading.vue
+  s_4711f22539a1a2::t_06c872e4218615 1-11
+.trae/skills/element-plus-helper/references/examples/examples/switch/prevent-switching.vue
+  s_4711f22539a1a2::t_c4e6d50f476396 1-45
+.trae/skills/element-plus-helper/references/examples/examples/switch/sizes.vue
+  s_4711f22539a1a2::t_00165d2cfe1247 1-23
+.trae/skills/element-plus-helper/references/examples/examples/switch/text-description.vue
+  s_4711f22539a1a2::t_8d6a9e9e404a3a 1-58
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/auto-resizer.vue
+  s_4711f22539a1a2::t_46170fb3896e41 1-47
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/basic.vue
+  s_4711f22539a1a2::t_8e6f7f1dbafcdb 1-41
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/cell-templating.vue
+  s_4711f22539a1a2::t_a81c29eb66d7c5 1-78
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/colspan.vue
+  s_4711f22539a1a2::t_7d877ed9267fbf 1-64
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/controlled-sort.vue
+  s_4711f22539a1a2::t_ed078ff3a51f70 1-61
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/cross-hovering.vue
+  s_4711f22539a1a2::t_1e1c4a84cb0aa5 1-94
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/detailed-view.vue
+  s_4711f22539a1a2::t_29873926185e54 1-86
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/dynamic-height.vue
+  s_4711f22539a1a2::t_0cfe1eaaf7908a 1-99
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/empty.vue
+  s_4711f22539a1a2::t_5ae82218a4cc75 1-29
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/filter.vue
+  s_4711f22539a1a2::t_c9e906f1cbe06c 1-151
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/fixed-columns.vue
+  s_4711f22539a1a2::t_55a72eaa2f92e0 1-64
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/footer.vue
+  s_4711f22539a1a2::t_cd426536aed951 1-56
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/grouping-header.vue
+  s_4711f22539a1a2::t_8604835d7e460f 1-131
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/inline-editing.vue
+  s_4711f22539a1a2::t_2c54f5a8ad2036 1-128
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/manual-scroll.vue
+  s_4711f22539a1a2::t_649c7beeb329b4 1-75
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/overlay.vue
+  s_4711f22539a1a2::t_9f5be72ed9465f 1-60
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/row-class.vue
+  s_4711f22539a1a2::t_7e82f5bc7559fc 1-88
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/rowspan.vue
+  s_4711f22539a1a2::t_84514d433be089 1-61
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/selection.vue
+  s_4711f22539a1a2::t_0c75cdb7a5a34b 1-114
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/sort.vue
+  s_4711f22539a1a2::t_dabf2eeb85aa16 1-61
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/spans.vue
+  s_4711f22539a1a2::t_4aedf024b49b56 1-86
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/sticky-rows.vue
+  s_4711f22539a1a2::t_f31d83ec07c395 1-71
+.trae/skills/element-plus-helper/references/examples/examples/table-v2/tree-data.vue
+  s_4711f22539a1a2::t_9e24386cedfee3 1-128
+.trae/skills/element-plus-helper/references/examples/examples/table/basic.vue
+  s_4711f22539a1a2::t_e8855495413c03 1-32
+.trae/skills/element-plus-helper/references/examples/examples/table/check-strictly.vue
+  s_4711f22539a1a2::t_26c9b5e5b40eb0 1-83
+.trae/skills/element-plus-helper/references/examples/examples/table/custom-column.vue
+  s_4711f22539a1a2::t_a77dde873c43c3 1-82
+.trae/skills/element-plus-helper/references/examples/examples/table/custom-header.vue
+  s_4711f22539a1a2::t_3c8cb650a1a412 1-72
+.trae/skills/element-plus-helper/references/examples/examples/table/custom-index.vue
+  s_4711f22539a1a2::t_bffbe786e30f3e 1-52
+.trae/skills/element-plus-helper/references/examples/examples/table/expandable-row.vue
+  s_4711f22539a1a2::t_5cb125c1bfc1ba 1-260
+.trae/skills/element-plus-helper/references/examples/examples/table/filter.vue
+  s_4711f22539a1a2::t_a0e478bbf11e93 1-106
+.trae/skills/element-plus-helper/references/examples/examples/table/fixed-column-and-group-header.vue
+  s_4711f22539a1a2::t_9414a0eccc3afa 1-73
+.trae/skills/element-plus-helper/references/examples/examples/table/fixed-column-and-header.vue
+  s_4711f22539a1a2::t_d64249edc6a004 1-71
+.trae/skills/element-plus-helper/references/examples/examples/table/fixed-column.vue
+  s_4711f22539a1a2::t_69d44d2a61d0be 1-63
+.trae/skills/element-plus-helper/references/examples/examples/table/fixed-header-with-fluid-header.vue
+  s_4711f22539a1a2::t_2b63f9aca4eb06 1-78
+.trae/skills/element-plus-helper/references/examples/examples/table/fixed-header.vue
+  s_4711f22539a1a2::t_9d2437efd99707 1-47
+.trae/skills/element-plus-helper/references/examples/examples/table/grouping-header.vue
+  s_4711f22539a1a2::t_1f433b01ac170a 1-75
+.trae/skills/element-plus-helper/references/examples/examples/table/multi-select.vue
+  s_4711f22539a1a2::t_555de63893e96f 1-105
+.trae/skills/element-plus-helper/references/examples/examples/table/rowspan-and-colspan.vue
+  s_4711f22539a1a2::t_8cfe76b57ca9c5 1-122
+.trae/skills/element-plus-helper/references/examples/examples/table/show-overflow-tooltip.vue
+  s_4711f22539a1a2::t_57e0bd2821f1db 1-47
+.trae/skills/element-plus-helper/references/examples/examples/table/single-select.vue
+  s_4711f22539a1a2::t_2887c29776bcc4 1-62
+.trae/skills/element-plus-helper/references/examples/examples/table/sort.vue
+  s_4711f22539a1a2::t_b69b6204831707 1-48
+.trae/skills/element-plus-helper/references/examples/examples/table/striped.vue
+  s_4711f22539a1a2::t_381d59184d78a5 1-32
+.trae/skills/element-plus-helper/references/examples/examples/table/summary.vue
+  s_4711f22539a1a2::t_83ab571d7a39ce 1-110
+.trae/skills/element-plus-helper/references/examples/examples/table/table-layout.vue
+  s_4711f22539a1a2::t_b51ee0f12e6006 1-42
+.trae/skills/element-plus-helper/references/examples/examples/table/tooltip-formatter.vue
+  s_4711f22539a1a2::t_240323e7839e97 1-92
+.trae/skills/element-plus-helper/references/examples/examples/table/tree-and-lazy.vue
+  s_4711f22539a1a2::t_d14db2301a86fe 1-132
+.trae/skills/element-plus-helper/references/examples/examples/table/with-border.vue
+  s_4711f22539a1a2::t_11503a2d5296c0 1-32
+.trae/skills/element-plus-helper/references/examples/examples/table/with-status.vue
+  s_4711f22539a1a2::t_2f1d05b5dc1295 1-66
+.trae/skills/element-plus-helper/references/examples/examples/tabs/basic.vue
+  s_4711f22539a1a2::t_5e8579b8c856bc 1-29
+.trae/skills/element-plus-helper/references/examples/examples/tabs/border-card.vue
+  s_4711f22539a1a2::t_352c7f2230b4d8 1-8
+.trae/skills/element-plus-helper/references/examples/examples/tabs/card-style.vue
+  s_4711f22539a1a2::t_d5064a8bebf96e 1-34
+.trae/skills/element-plus-helper/references/examples/examples/tabs/custom-tab.vue
+  s_4711f22539a1a2::t_64480259738d5f 1-36
+.trae/skills/element-plus-helper/references/examples/examples/tabs/customized-add-button-icon.vue
+  s_4711f22539a1a2::t_b70722c05d1998 1-84
+.trae/skills/element-plus-helper/references/examples/examples/tabs/customized-trigger.vue
+  s_4711f22539a1a2::t_d5a112f0bb791d 1-80
+.trae/skills/element-plus-helper/references/examples/examples/tabs/default-value.vue
+  s_4711f22539a1a2::t_489d4583b717df 1-47
+.trae/skills/element-plus-helper/references/examples/examples/tabs/dynamic-tabs.vue
+  s_4711f22539a1a2::t_cf484f853c8e94 1-79
+.trae/skills/element-plus-helper/references/examples/examples/tabs/tab-position.vue
+  s_4711f22539a1a2::t_598fb8751fc7b2 1-37
+.trae/skills/element-plus-helper/references/examples/examples/tag/basic.vue
+  s_4711f22539a1a2::t_903855430d39b1 1-9
+.trae/skills/element-plus-helper/references/examples/examples/tag/checkable.vue
+  s_4711f22539a1a2::t_14107d69762751 1-72
+.trae/skills/element-plus-helper/references/examples/examples/tag/editable.vue
+  s_4711f22539a1a2::t_ddf240725a3c27 1-55
+.trae/skills/element-plus-helper/references/examples/examples/tag/removable.vue
+  s_4711f22539a1a2::t_acaa98bc58f365 1-26
+.trae/skills/element-plus-helper/references/examples/examples/tag/rounded.vue
+  s_4711f22539a1a2::t_f4efadf2274759 1-51
+.trae/skills/element-plus-helper/references/examples/examples/tag/sizes.vue
+  s_4711f22539a1a2::t_5faa1eb96ad1b5 1-7
+.trae/skills/element-plus-helper/references/examples/examples/tag/theme.vue
+  s_4711f22539a1a2::t_b4c2684d9612b4 1-51
+.trae/skills/element-plus-helper/references/examples/examples/text/basic.vue
+  s_4711f22539a1a2::t_17fdcad407b427 1-8
+.trae/skills/element-plus-helper/references/examples/examples/text/mixed.vue
+  s_4711f22539a1a2::t_49a6de4229f100 1-26
+.trae/skills/element-plus-helper/references/examples/examples/text/override.vue
+  s_4711f22539a1a2::t_8ef29e0ca48ca4 1-19
+.trae/skills/element-plus-helper/references/examples/examples/text/sizes.vue
+  s_4711f22539a1a2::t_fcd591cc2fc318 1-5
+.trae/skills/element-plus-helper/references/examples/examples/text/truncated.vue
+  s_4711f22539a1a2::t_42d96d7444f0ec 1-13
+.trae/skills/element-plus-helper/references/examples/examples/time-picker/basic-range.vue
+  s_4711f22539a1a2::t_6066ca19883156 1-49
+.trae/skills/element-plus-helper/references/examples/examples/time-picker/basic.vue
+  s_4711f22539a1a2::t_2fb72a4a43efd1 1-23
+.trae/skills/element-plus-helper/references/examples/examples/time-picker/range.vue
+  s_4711f22539a1a2::t_b23e8dc3ba73d3 1-42
+.trae/skills/element-plus-helper/references/examples/examples/time-select/basic.vue
+  s_4711f22539a1a2::t_20cd9f6873d575 1-16
+.trae/skills/element-plus-helper/references/examples/examples/time-select/time-formats.vue
+  s_4711f22539a1a2::t_b9c026a605d57f 1-17
+.trae/skills/element-plus-helper/references/examples/examples/time-select/time-range.vue
+  s_4711f22539a1a2::t_0d88fb81c86ac3 1-29
+.trae/skills/element-plus-helper/references/examples/examples/timeline/basic.vue
+  s_4711f22539a1a2::t_ab98de573e2a52 1-28
+.trae/skills/element-plus-helper/references/examples/examples/timeline/center.vue
+  s_4711f22539a1a2::t_f4709a42c4c78c 1-22
+.trae/skills/element-plus-helper/references/examples/examples/timeline/custom-node.vue
+  s_4711f22539a1a2::t_0cb7055e57f4d3 1-56
+.trae/skills/element-plus-helper/references/examples/examples/timeline/custom-timestamp.vue
+  s_4711f22539a1a2::t_6c15b3faccbe3e 1-22
+.trae/skills/element-plus-helper/references/examples/examples/timeline/mode.vue
+  s_4711f22539a1a2::t_014d61ab0b51c2 1-41
+.trae/skills/element-plus-helper/references/examples/examples/timeline/reverse.vue
+  s_4711f22539a1a2::t_b960101c8a0fa5 1-33
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/advanced-usage.vue
+  s_4711f22539a1a2::t_28e515ef621a92 1-18
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/animations.vue
+  s_4711f22539a1a2::t_e1cb60da5c14cb 1-23
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/append-to.vue
+  s_4711f22539a1a2::t_6ed581cb5ce4ec 1-27
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/basic.vue
+  s_4711f22539a1a2::t_d7b4743134d6a8 1-128
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/controlled.vue
+  s_4711f22539a1a2::t_412735d80d6cfe 1-16
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/html-content.vue
+  s_4711f22539a1a2::t_e25fad4275dba8 1-8
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/rich-content.vue
+  s_4711f22539a1a2::t_afcdb1c28de60d 1-6
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/singleton.vue
+  s_4711f22539a1a2::t_d8f40ca4af962e 1-49
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/theme.vue
+  s_4711f22539a1a2::t_dbf5db7238e090 1-25
+.trae/skills/element-plus-helper/references/examples/examples/tooltip/virtual-trigger.vue
+  s_4711f22539a1a2::t_a34c084c10fd50 1-43
+.trae/skills/element-plus-helper/references/examples/examples/tour/basic.vue
+  s_4711f22539a1a2::t_f60c036f7b5381 1-45
+.trae/skills/element-plus-helper/references/examples/examples/tour/indicator.vue
+  s_4711f22539a1a2::t_ef7daabe2df205 1-45
+.trae/skills/element-plus-helper/references/examples/examples/tour/mask.vue
+  s_4711f22539a1a2::t_5472ac1d6a2487 1-59
+.trae/skills/element-plus-helper/references/examples/examples/tour/non-modal.vue
+  s_4711f22539a1a2::t_ef3b23fe2a8b97 1-42
+.trae/skills/element-plus-helper/references/examples/examples/tour/placement.vue
+  s_4711f22539a1a2::t_83873bc8b8eabb 1-34
+.trae/skills/element-plus-helper/references/examples/examples/tour/target.vue
+  s_4711f22539a1a2::t_b3c1f34aa8a8e4 1-37
+.trae/skills/element-plus-helper/references/examples/examples/transfer/basic.vue
+  s_4711f22539a1a2::t_9b35e113bad234 1-28
+.trae/skills/element-plus-helper/references/examples/examples/transfer/customizable.vue
+  s_4711f22539a1a2::t_83d2f9b6dfcb14 1-109
+.trae/skills/element-plus-helper/references/examples/examples/transfer/empty-content.vue
+  s_4711f22539a1a2::t_b81a75a88208a0 1-34
+.trae/skills/element-plus-helper/references/examples/examples/transfer/filterable.vue
+  s_4711f22539a1a2::t_392f1c2d04c431 1-48
+.trae/skills/element-plus-helper/references/examples/examples/transfer/prop-alias.vue
+  s_4711f22539a1a2::t_ae532db7880167 1-35
+.trae/skills/element-plus-helper/references/examples/examples/transfer/virtual-scroll.vue
+  s_4711f22539a1a2::t_1bd9b50789f70d 1-28
+.trae/skills/element-plus-helper/references/examples/examples/transitions/collapse.vue
+  s_4711f22539a1a2::t_6272c537dfc4c2 1-33
+.trae/skills/element-plus-helper/references/examples/examples/transitions/fade.vue
+  s_4711f22539a1a2::t_3247fc72d307c5 1-41
+.trae/skills/element-plus-helper/references/examples/examples/transitions/zoom.vue
+  s_4711f22539a1a2::t_baf116fc12b1bd 1-55
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/basic.vue
+  s_4711f22539a1a2::t_d08cc19fcd5d34 1-94
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/check-strictly.vue
+  s_4711f22539a1a2::t_3d6f6c75d9528d 1-107
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/disabled.vue
+  s_4711f22539a1a2::t_b3de338eb11954 1-83
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/filterable.vue
+  s_4711f22539a1a2::t_91364b79b08aa9 1-110
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/lazy.vue
+  s_4711f22539a1a2::t_54b2e3ebcf6c26 1-54
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/multiple.vue
+  s_4711f22539a1a2::t_59125ca2e36ca7 1-109
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/node-key.vue
+  s_4711f22539a1a2::t_e43f7f6e1bdc51 1-33
+.trae/skills/element-plus-helper/references/examples/examples/tree-select/slots.vue
+  s_4711f22539a1a2::t_8baa856e8001eb 1-104
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/basic.vue
+  s_4711f22539a1a2::t_61f00e94e956cd 1-51
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/custom-icon.vue
+  s_4711f22539a1a2::t_ac2297fa5b64b4 1-69
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/custom-node-class.vue
+  s_4711f22539a1a2::t_6962c25d34652f 1-85
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/custom-node.vue
+  s_4711f22539a1a2::t_b51a150f9a5728 1-75
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/default-state.vue
+  s_4711f22539a1a2::t_7cdfd9cb8d2a91 1-69
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/disabled.vue
+  s_4711f22539a1a2::t_c82d66823e1dd5 1-55
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/filter.vue
+  s_4711f22539a1a2::t_ee03b2175de53d 1-69
+.trae/skills/element-plus-helper/references/examples/examples/tree-v2/selectable.vue
+  s_4711f22539a1a2::t_16f5fad9f19ef0 1-52
+.trae/skills/element-plus-helper/references/examples/examples/tree/accordion.vue
+  s_4711f22539a1a2::t_8d16def5589904 1-82
+.trae/skills/element-plus-helper/references/examples/examples/tree/basic.vue
+  s_4711f22539a1a2::t_ddec92b9d39023 1-82
+.trae/skills/element-plus-helper/references/examples/examples/tree/checking-tree.vue
+  s_4711f22539a1a2::t_04e419f7ae8456 1-119
+.trae/skills/element-plus-helper/references/examples/examples/tree/custom-leaf.vue
+  s_4711f22539a1a2::t_f35e021c1cff02 1-45
+.trae/skills/element-plus-helper/references/examples/examples/tree/custom-node-class.vue
+  s_4711f22539a1a2::t_661087fbdabe5e 1-98
+.trae/skills/element-plus-helper/references/examples/examples/tree/customized-node.vue
+  s_4711f22539a1a2::t_26f1b6ea1ca6b9 1-177
+.trae/skills/element-plus-helper/references/examples/examples/tree/default-state.vue
+  s_4711f22539a1a2::t_885079061662bf 1-68
+.trae/skills/element-plus-helper/references/examples/examples/tree/disabled.vue
+  s_4711f22539a1a2::t_16e476f63adb66 1-56
+.trae/skills/element-plus-helper/references/examples/examples/tree/draggable.vue
+  s_4711f22539a1a2::t_edc486bef6291c 1-124
+.trae/skills/element-plus-helper/references/examples/examples/tree/filtering.vue
+  s_4711f22539a1a2::t_8aeee997be082b 1-95
+.trae/skills/element-plus-helper/references/examples/examples/tree/multiple-times-load.vue
+  s_4711f22539a1a2::t_fcf89b1e82579a 1-34
+.trae/skills/element-plus-helper/references/examples/examples/tree/selectable.vue
+  s_4711f22539a1a2::t_37789028367ca1 1-66
+.trae/skills/element-plus-helper/references/examples/examples/typography/convention.vue
+  s_4711f22539a1a2::t_b5da552268c42a 1-64
+.trae/skills/element-plus-helper/references/examples/examples/typography/font.vue
+  s_4711f22539a1a2::t_19366810a76b10 1-31
+.trae/skills/element-plus-helper/references/examples/examples/typography/line-height.vue
+  s_4711f22539a1a2::t_2bdffbd0fe3a98 1-20
+.trae/skills/element-plus-helper/references/examples/examples/upload/avatar.vue
+  s_4711f22539a1a2::t_4c40be329aa8da 1-71
+.trae/skills/element-plus-helper/references/examples/examples/upload/basic.vue
+  s_4711f22539a1a2::t_ba706dd321972f 1-63
+.trae/skills/element-plus-helper/references/examples/examples/upload/custom-thumbnail.vue
+  s_4711f22539a1a2::t_f1037247378df8 1-61
+.trae/skills/element-plus-helper/references/examples/examples/upload/directory.vue
+  s_4711f22539a1a2::t_a4a39cd431fbe8 1-25
+.trae/skills/element-plus-helper/references/examples/examples/upload/drag-and-drop.vue
+  s_4711f22539a1a2::t_4301fe55106ea1 1-22
+.trae/skills/element-plus-helper/references/examples/examples/upload/file-list-with-thumbnail.vue
+  s_4711f22539a1a2::t_eab32da27b99eb 1-42
+.trae/skills/element-plus-helper/references/examples/examples/upload/file-list.vue
+  s_4711f22539a1a2::t_323730f00423d3 1-36
+.trae/skills/element-plus-helper/references/examples/examples/upload/limit-cover.vue
+  s_4711f22539a1a2::t_98f05ac59e30ef 1-42
+.trae/skills/element-plus-helper/references/examples/examples/upload/manual.vue
+  s_4711f22539a1a2::t_64702fd7e39508 1-34
+.trae/skills/element-plus-helper/references/examples/examples/upload/photo-wall.vue
+  s_4711f22539a1a2::t_936831e12e748f 1-69
+.trae/skills/element-plus-helper/references/examples/examples/watermark/basic.vue
+  s_4711f22539a1a2::t_1fb02e0ad38093 1-26
+.trae/skills/element-plus-helper/references/examples/examples/watermark/custom.vue
+  s_4711f22539a1a2::t_571c4e8730a91a 1-114
+.trae/skills/element-plus-helper/references/examples/examples/watermark/image.vue
+  s_4711f22539a1a2::t_5d9a55b0be94b4 1-9
+.trae/skills/element-plus-helper/references/examples/examples/watermark/multi-line.vue
+  s_4711f22539a1a2::t_ade19f2015e606 1-26
+.trae/skills/element-plus-helper/references/zh-CN/component/container.md
+  s_4711f22539a1a2::t_51c399f6ae5dd9 1-302
+.trae/skills/element-plus-helper/references/zh-CN/component/date-picker.md
+  s_4711f22539a1a2::t_61a2b74b62cc00 1-1609
+.trae/skills/element-plus-helper/references/zh-CN/component/dialog.md
+  s_4711f22539a1a2::t_65fa9443d22365 1-733
+.trae/skills/element-plus-helper/references/zh-CN/component/drawer.md
+  s_4711f22539a1a2::t_fb413a446ed96c 1-423
+.trae/skills/element-plus-helper/references/zh-CN/component/form.md
+  s_4711f22539a1a2::t_d0b94fbc99d783 1-1014
+.trae/skills/element-plus-helper/references/zh-CN/component/input-number.md
+  s_4711f22539a1a2::t_493e2357fc86be 1-280
+.trae/skills/element-plus-helper/references/zh-CN/component/input.md
+  s_4711f22539a1a2::t_bed2be2609b901 1-651
+.trae/skills/element-plus-helper/references/zh-CN/component/loading.md
+  s_4711f22539a1a2::t_ab02f74cfc7f2a 1-239
+.trae/skills/element-plus-helper/references/zh-CN/component/mention.md
+  s_4711f22539a1a2::t_f8ef440f61c839 1-418
+.trae/skills/element-plus-helper/references/zh-CN/component/message-box.md
+  s_4711f22539a1a2::t_3465d898a051b0 1-584
+.trae/skills/element-plus-helper/references/zh-CN/component/message.md
+  s_4711f22539a1a2::t_78cb1859db9f1a 1-359
+.trae/skills/element-plus-helper/references/zh-CN/component/notification.md
+  s_4711f22539a1a2::t_e8c063ba38ed34 1-359
+.trae/skills/element-plus-helper/references/zh-CN/component/space.md
+  s_4711f22539a1a2::t_ddaf2d4e77db2f 1-308
+.trae/skills/element-plus-helper/references/zh-CN/component/statistic.md
+  s_4711f22539a1a2::t_969b67eef223d3 1-316
+.trae/skills/element-plus-helper/references/zh-CN/component/tooltip.md
+  s_4711f22539a1a2::t_4745a1a737fe35 1-485
+.trae/skills/element-plus-helper/references/zh-CN/component/tree-select.md
+  s_4711f22539a1a2::t_796927b731065c 1-783
+.trae/skills/element-plus-helper/references/zh-CN/component/tree-v2.md
+  s_4711f22539a1a2::t_d0a3cffdaf841b 1-636
+.trae/skills/element-plus-helper/references/zh-CN/component/tree.md
+  s_4711f22539a1a2::t_cf4cfd82d8d593 1-1199
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.2",
+  "base_commit_sha": "6e7667f0ddbbffd88d4a6d99d64748a19ced038a",
+  "prompts": {},
+  "sessions": {
+    "s_4711f22539a1a2": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a83cc6685761c508dd063d1",
+        "model": "qwen3.8-max__dev"
+      },
+      "human_author": "jluxx <1203184936@qq.com>"
+    }
+  }
+}
